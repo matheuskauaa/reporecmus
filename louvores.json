@@ -1,7 +1,325 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T02:23:15.549Z",
+  "updatedAt": "2026-12-07T02:40:27.412Z",
   "sessions": [
+    {
+      "id": "session-yahweh-se-manifestara-eu-vejo-uma-pequena-nuvem",
+      "slug": "yahweh-se-manifestara-eu-vejo-uma-pequena-nuvem",
+      "href": "/p/yahweh-se-manifestara-eu-vejo-uma-pequena-nuvem",
+      "isExample": false,
+      "createdAt": "2026-12-07T02:35:40.159Z",
+      "defaultTheme": "light",
+      "headerKicker": "GRAVAÇÃO AO VIVO",
+      "headerBrand": "REC Music",
+      "badgeLabel": "Culto de Avivamento",
+      "titleParts": [
+        "YAHWEH SE MANIFESTARÁ",
+        "EU VEJO UMA PEQUENA NUVEM"
+      ],
+      "recordedDate": "06 de Dezembro de 2026",
+      "recordedIsoDate": "2026-12-06",
+      "relativeDateStyle": "gravado",
+      "recordedRelative": "Gravado hoje",
+      "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20rec%20-%200212%20yahee.opus",
+      "defaultDurationSec": 539,
+      "waveformPeaks": [
+        0.48,
+        0.62,
+        0.71,
+        0.78,
+        0.64,
+        0.88,
+        0.72,
+        0.65,
+        0.9,
+        0.92,
+        0.84,
+        0.95,
+        0.75,
+        0.83,
+        0.58,
+        0.8,
+        0.85,
+        0.94,
+        0.79,
+        0.86,
+        0.9,
+        0.98,
+        0.92,
+        0.97,
+        1,
+        0.85,
+        0.71,
+        0.68,
+        0.76,
+        0.93,
+        0.96,
+        0.66,
+        0.75,
+        0.84,
+        0.88,
+        0.65,
+        0.35,
+        0.41,
+        0.28,
+        0.32
+      ],
+      "tracks": [
+        {
+          "id": "edit-1796610143800-1",
+          "number": "01",
+          "title": "Yahweh Se Manifestará",
+          "artist": "Marcos Freire",
+          "startSec": 0,
+          "endSec": 312,
+          "timeRangeLabel": "00:00 - 05:12",
+          "lyrics": [
+            "Yahweh, Rafah",
+            "Elohim, Shaddai",
+            "Jireh, Adonai",
+            "Se manifestará",
+            "-",
+            "Sentimos Tua glória neste lugar",
+            "Algo grande acontecerá",
+            "Se ativa o sobrenatural",
+            "Sentimos Sua glória neste lugar",
+            "Algo grande acontecerá",
+            "Se ativa o sobrenatural",
+            "-",
+            "Se adorarmos, Deus se manifestará",
+            "Se clamarmos, Deus se manifestará",
+            "Se buscarmos, Deus se manifestará"
+          ]
+        },
+        {
+          "id": "edit-1796610512926",
+          "number": "02",
+          "title": "Faz Chover",
+          "artist": "Apascentar de Louvor",
+          "startSec": 312,
+          "endSec": 539,
+          "timeRangeLabel": "05:12 - 08:59",
+          "lyrics": [
+            "Eu vejo uma pequena nuvem",
+            "Do tamanho da mão de um homem",
+            "Mas este é o sinal",
+            "Que a tua chuva vai descer",
+            "-",
+            "Faz chover, faz chover",
+            "Abre as comportas dos céus",
+            "E faz chover, faz chover",
+            "Abre as comportas dos céus",
+            "-",
+            "Se pedirmos, Jesus virá",
+            "Como chuva descerá"
+          ]
+        }
+      ],
+      "ministry": {
+        "kicker": "MINISTRAÇÃO",
+        "name": "Virgílio Rocha",
+        "role": "REC Music",
+        "imageUrl": "https://i.ibb.co/67bTPHpT/746-A56-F9-2-E74-4082-903-C-E01-DE60-E46-CE-1.png",
+        "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
+      },
+      "styleCategory": {
+        "kicker": "ESTILO & RAIZ",
+        "name": "Contemporâneo",
+        "subtitle": "Adoração Congregacional",
+        "imageUrl": "https://cdn-images.dzcdn.net/images/cover/0b20affad7daee4c78f8225efe4ab387/0x1900-000000-80-0-0.jpg",
+        "description": ""
+      },
+      "rhythm": {
+        "start": "medio",
+        "end": "medio"
+      },
+      "videoBroadcast": {
+        "enabled": true,
+        "title": "Culto em Vídeo",
+        "subtitle": "Disponível no canal oficial",
+        "badge": "TRANSMISSÃO AO VIVO",
+        "ctaText": "Ir direto para o momento do louvor",
+        "timestampLabel": "Início em 23:21",
+        "thumbnailUrl": "https://i.ytimg.com/vi/pJT_64X9J1g/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLA8QiJDBhwJc2HylOhER4cd8Jppdg",
+        "videoUrl": "https://www.youtube.com/live/pJT_64X9J1g?t=602",
+        "notes": ""
+      }
+    },
+    {
+      "id": "session-em-tua-presenca-santo-espirito-o-fogo-nunca-dorme",
+      "slug": "em-tua-presenca-santo-espirito-o-fogo-nunca-dorme",
+      "href": "/p/em-tua-presenca-santo-espirito-o-fogo-nunca-dorme",
+      "isExample": false,
+      "createdAt": "2026-12-07T02:21:03.857Z",
+      "defaultTheme": "light",
+      "headerKicker": "GRAVAÇÃO AO VIVO",
+      "headerBrand": "REC Music",
+      "badgeLabel": "Culto de Avivamento",
+      "titleParts": [
+        "EM TUA PRESENÇA",
+        "SANTO ESPÍRITO",
+        "O FOGO NUNCA DORME"
+      ],
+      "recordedDate": "02 de Dezembro de 2026",
+      "recordedIsoDate": "2026-12-02",
+      "relativeDateStyle": "gravado",
+      "recordedRelative": "Culto há 4 dias",
+      "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%200212%20-%20em%20tua%20presen%C3%A7a.opus",
+      "defaultDurationSec": 828,
+      "waveformPeaks": [
+        0.48,
+        0.62,
+        0.71,
+        0.78,
+        0.64,
+        0.88,
+        0.72,
+        0.65,
+        0.9,
+        0.92,
+        0.84,
+        0.95,
+        0.75,
+        0.83,
+        0.58,
+        0.8,
+        0.85,
+        0.94,
+        0.79,
+        0.86,
+        0.9,
+        0.98,
+        0.92,
+        0.97,
+        1,
+        0.85,
+        0.71,
+        0.68,
+        0.76,
+        0.93,
+        0.96,
+        0.66,
+        0.75,
+        0.84,
+        0.88,
+        0.65,
+        0.35,
+        0.41,
+        0.28,
+        0.32
+      ],
+      "tracks": [
+        {
+          "id": "edit-1796609744369-1",
+          "number": "01",
+          "title": "Em Tua Presença",
+          "artist": "Nívea Soares",
+          "startSec": 0,
+          "endSec": 226,
+          "timeRangeLabel": "00:00 - 03:46",
+          "lyrics": [
+            "Santo Espírito, eu me rendo ao Teu agir",
+            "Meu anseio é permanecer em Teu amor",
+            "-",
+            "Em Tua presença, Senhor, em Tua presença",
+            "Em Tua presença, Senhor, em Tua presença",
+            "-",
+            "Eu quero estar neste lugar",
+            "Onde o poder não me corrompa",
+            "Riquezas não me ceguem",
+            "-",
+            "Eu quero estar neste lugar",
+            "Onde o mundo não me atraia",
+            "Paixões não me seduzam",
+            "-",
+            "Em Tua presença, Senhor Jesus",
+            "É onde eu quero estar",
+            "Em Tua presença, Senhor Jesus"
+          ]
+        },
+        {
+          "id": "edit-1796609806953",
+          "number": "02",
+          "title": "Santo Espírito",
+          "artist": "Laura Souguellis",
+          "startSec": 226,
+          "endSec": 441,
+          "timeRangeLabel": "03:46 - 07:21",
+          "lyrics": [
+            "Santo Espírito, és bem-vindo aqui",
+            "Vem inundar, encher esse lugar",
+            "É o desejo do meu coração",
+            "Sermos inundados por Tua glória, Senhor",
+            "-",
+            "Não há nada como Tua glória",
+            "Não há nada como Tua glória",
+            "Não há nada como Tua glória",
+            "E habita entre nós",
+            "-",
+            "Vamos provar quão real é Tua presença",
+            "Vamos provar da Tua glória e bondade",
+            "Vamos provar quão real é Tua presença",
+            "Vamos provar da Tua glória e bondade"
+          ]
+        },
+        {
+          "id": "edit-1796609807209",
+          "number": "03",
+          "title": "O Fogo Nunca Dorme",
+          "artist": "Alessandro Vilas Boas",
+          "startSec": 441,
+          "endSec": 828,
+          "timeRangeLabel": "07:21 - 13:48",
+          "lyrics": [
+            "Existe um trono colocado no mais alto lugar",
+            "Rodeado de anjos, onde Deus reina",
+            "E a minha vida, Ele governa",
+            "E a minha vida, Ele governa",
+            "-",
+            "E esse Rei veio a mim",
+            "Com Seus olhos em chamas",
+            "E eu perguntei sobre os Seus olhos",
+            "Sorrindo, me disse, eh",
+            "-",
+            "O fogo nunca dorme",
+            "O fogo nunca apaga",
+            "Nunca apagará, não, não, não",
+            "Deus nunca morre",
+            "Deus nunca é vencido",
+            "Nunca é vencido"
+          ]
+        }
+      ],
+      "ministry": {
+        "kicker": "MINISTRAÇÃO",
+        "name": "Virgílio Rocha",
+        "role": "REC Music",
+        "imageUrl": "https://i.ibb.co/p67vPpLL/DCFC3055-4-F6-A-4-D04-82-DE-73-BEAAC65-DFC-1.png",
+        "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
+      },
+      "styleCategory": {
+        "kicker": "ESTILO & RAIZ",
+        "name": "Contemporâneo",
+        "subtitle": "Adoração Congregacional",
+        "imageUrl": "https://multitracks.blob.core.windows.net/public/images/albums/568/507.jpg",
+        "description": ""
+      },
+      "rhythm": {
+        "start": "medio",
+        "end": "medio"
+      },
+      "videoBroadcast": {
+        "enabled": true,
+        "title": "Culto em Vídeo",
+        "subtitle": "Disponível no canal oficial",
+        "badge": "TRANSMISSÃO AO VIVO",
+        "ctaText": "Ir direto para o momento do louvor",
+        "timestampLabel": "Início em 10:02",
+        "thumbnailUrl": "https://i.ytimg.com/vi/pJT_64X9J1g/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLA8QiJDBhwJc2HylOhER4cd8Jppdg",
+        "videoUrl": "https://www.youtube.com/live/pJT_64X9J1g?t=602",
+        "notes": ""
+      }
+    },
     {
       "id": "session-eu-tenho-voce-os-planos-de-deus-hino-da-vitoria",
       "slug": "eu-tenho-voce-os-planos-de-deus-hino-da-vitoria",
@@ -20,7 +338,7 @@
       "recordedDate": "29 de Novembro de 2026",
       "recordedIsoDate": "2026-11-29",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Culto de ontem",
+      "recordedRelative": "Gravado há 1 semana",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%202911%20-%20final.opus",
       "defaultDurationSec": 183,
       "waveformPeaks": [
@@ -150,7 +468,7 @@
       ],
       "ministry": {
         "kicker": "MINISTRAÇÃO",
-        "name": "REC Music",
+        "name": "Rafael Lima",
         "role": "REC Music",
         "imageUrl": "https://i.ibb.co/TDVbJ6LZ/asda-1.png",
         "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
@@ -196,7 +514,7 @@
       "recordedDate": "29 de Novembro de 2026",
       "recordedIsoDate": "2026-11-29",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado ontem",
+      "recordedRelative": "Gravado há 1 semana",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%202911%20-%20que%20ele%20cres%C3%A7a.opus",
       "defaultDurationSec": 639,
       "waveformPeaks": [
@@ -310,7 +628,7 @@
       ],
       "ministry": {
         "kicker": "MINISTRAÇÃO",
-        "name": "REC Music",
+        "name": "Rafael Lima",
         "role": "REC Music",
         "imageUrl": "https://i.ibb.co/SXhbmsXZ/3-C811-B5-F-3-EFF-46-F1-9-B8-A-4-EA9-A63-DEFAF-1-1.png",
         "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
@@ -357,7 +675,7 @@
       "recordedDate": "29 de Novembro de 2026",
       "recordedIsoDate": "2026-11-29",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Publicado ontem",
+      "recordedRelative": "Culto há 7 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%202911%20-%20quem%20%C3%A9%20esse.opus",
       "defaultDurationSec": 517,
       "waveformPeaks": [
@@ -498,7 +816,7 @@
       ],
       "ministry": {
         "kicker": "MINISTRAÇÃO",
-        "name": "REC Music",
+        "name": "Rafael Lima",
         "role": "REC Music",
         "imageUrl": "https://i.ibb.co/Hp9c9zN8/flux-3-image-klein-b-Agora-remova-a-escri-1.png",
         "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
@@ -545,7 +863,7 @@
       "recordedDate": "29 de Novembro de 2026",
       "recordedIsoDate": "2026-11-29",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Culto de ontem",
+      "recordedRelative": "Há 1 semana",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%202911%20-%20sonda%20me.opus",
       "defaultDurationSec": 451,
       "waveformPeaks": [
@@ -673,7 +991,7 @@
       ],
       "ministry": {
         "kicker": "MINISTRAÇÃO",
-        "name": "REC Music",
+        "name": "Rafael Lima",
         "role": "REC Music",
         "imageUrl": "https://i.ibb.co/5X9N8858/iamge.png",
         "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
@@ -718,7 +1036,7 @@
       "recordedDate": "29 de Novembro de 2026",
       "recordedIsoDate": "2026-11-29",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado ontem",
+      "recordedRelative": "Culto há 7 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%202911%20-%20tua%20gra%C3%A7a%20me%20basta.opus",
       "defaultDurationSec": 537,
       "waveformPeaks": [
@@ -823,7 +1141,7 @@
       ],
       "ministry": {
         "kicker": "MINISTRAÇÃO",
-        "name": "REC Music",
+        "name": "Rafael Lima",
         "role": "REC Music",
         "imageUrl": "https://i.ibb.co/qYRJ5Rt5/3-C811-B5-F-3-EFF-46-F1-9-B8-A-4-EA9-A63-DEFAF-1.png",
         "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
@@ -870,7 +1188,7 @@
       "recordedDate": "29 de Novembro de 2026",
       "recordedIsoDate": "2026-11-29",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Culto de ontem",
+      "recordedRelative": "Culto há 7 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%202911%20-%20tudo%20%C3%A9%20perda.opus",
       "defaultDurationSec": 895,
       "waveformPeaks": [
@@ -1037,7 +1355,7 @@
       ],
       "ministry": {
         "kicker": "MINISTRAÇÃO",
-        "name": "REC Music",
+        "name": "Rafael Lima",
         "role": "REC Music",
         "imageUrl": "https://i.ibb.co/Hpx1nS81/b-Quero-deixar-apenas-1.png",
         "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
@@ -1084,7 +1402,7 @@
       "recordedDate": "25 de Novembro de 2026",
       "recordedIsoDate": "2026-11-25",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Culto de ontem",
+      "recordedRelative": "Há 11 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%202511%20-%20%C3%A9%20ele.opus",
       "defaultDurationSec": 762,
       "waveformPeaks": [
@@ -1266,7 +1584,7 @@
       ],
       "ministry": {
         "kicker": "MINISTRAÇÃO",
-        "name": "REC Music",
+        "name": "Rafael Lima",
         "role": "REC Music",
         "imageUrl": "https://i.ibb.co/ds9bRvKD/image.jpg",
         "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
@@ -1311,7 +1629,7 @@
       "recordedDate": "25 de Novembro de 2026",
       "recordedIsoDate": "2026-11-25",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Publicado ontem",
+      "recordedRelative": "Publicado há 11 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%202511%20-%20tu%20es.opus",
       "defaultDurationSec": 725,
       "waveformPeaks": [
@@ -1422,7 +1740,7 @@
       ],
       "ministry": {
         "kicker": "MINISTRAÇÃO",
-        "name": "REC Music",
+        "name": "Rafael Lima",
         "role": "REC Music",
         "imageUrl": "https://i.ibb.co/XxjgGQJz/asdd.png",
         "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
@@ -1470,7 +1788,7 @@
       "recordedDate": "22 de Novembro de 2026",
       "recordedIsoDate": "2026-11-22",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Ontem",
+      "recordedRelative": "Há 2 semanas",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20rec%20-%202211%20rafa.m4a",
       "defaultDurationSec": 1503,
       "waveformPeaks": [
@@ -1683,7 +2001,7 @@
       ],
       "ministry": {
         "kicker": "MINISTRAÇÃO",
-        "name": "REC Music",
+        "name": "Rafael Lima",
         "role": "REC Music",
         "imageUrl": "https://i.ibb.co/xSrM7D3z/5572-FCE2-F10-F-40-E3-9561-A6-FD19-E8-D5-DC.png",
         "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
@@ -1694,6 +2012,10 @@
         "subtitle": "Adoração Congregacional",
         "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfUpi98rEtFUsli_nEMTEH53jNJVMZvj63bAr3Sp96MQ&s",
         "description": ""
+      },
+      "rhythm": {
+        "start": "medio",
+        "end": "medio"
       },
       "videoBroadcast": {
         "enabled": true,
@@ -1986,7 +2308,7 @@
       "recordedDate": "22 de Novembro de 2026",
       "recordedIsoDate": "2026-11-22",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 4 dias",
+      "recordedRelative": "Culto há 2 semanas",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%202211%20-%20poderoso%20deus.m4a",
       "defaultDurationSec": 875,
       "waveformPeaks": [
@@ -2100,7 +2422,7 @@
       ],
       "ministry": {
         "kicker": "MINISTRAÇÃO",
-        "name": "REC Music",
+        "name": "Rafael Lima",
         "role": "REC Music",
         "imageUrl": "https://i.ibb.co/DPk4GKbZ/FF10-D886-0-CEA-48-F5-8-BF1-60-C228952-DD9.png",
         "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
@@ -2274,7 +2596,7 @@
       "recordedDate": "18 de Novembro de 2026",
       "recordedIsoDate": "2026-11-18",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Publicado há 5 dias",
+      "recordedRelative": "Culto há 2 semanas",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20backup%20-%201911-fogo-dos-teus-olhos.m4a",
       "defaultDurationSec": 616,
       "waveformPeaks": [
@@ -2392,7 +2714,7 @@
       ],
       "ministry": {
         "kicker": "MINISTRAÇÃO",
-        "name": "REC Music",
+        "name": "Rafael Lima",
         "role": "REC Music",
         "imageUrl": "https://i.ibb.co/0pXr5MY6/C8-EF9858-9-FCE-47-F2-884-C-5-F713-E0115-CF.png",
         "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
@@ -2403,6 +2725,10 @@
         "subtitle": "Adoração Congregacional",
         "imageUrl": "https://i.scdn.co/image/ab67616d0000b273c21fddf03d5500004ff632cb",
         "description": "Medley contínuo com transições ao vivo e participação da igreja."
+      },
+      "rhythm": {
+        "start": "medio",
+        "end": "medio"
       },
       "videoBroadcast": {
         "enabled": true,
@@ -2434,7 +2760,7 @@
       "recordedDate": "18 de Novembro de 2026",
       "recordedIsoDate": "2026-11-18",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 5 dias",
+      "recordedRelative": "Há 2 semanas",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20backup%20-%201811-sublime.m4a",
       "defaultDurationSec": 684,
       "waveformPeaks": [
@@ -2562,7 +2888,7 @@
       ],
       "ministry": {
         "kicker": "MINISTRAÇÃO",
-        "name": "REC Music",
+        "name": "Rafael Lima",
         "role": "REC Music",
         "imageUrl": "https://i.ibb.co/cSMXTMBf/15-EF7-BEE-713-B-4-D91-89-D6-EF6-C2-F6-B2-ECD.png",
         "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
@@ -2573,6 +2899,10 @@
         "subtitle": "Adoração Congregacional",
         "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm1zwoZgTLuadZx9PTFvfWpLWO_80ZAiiYx2Qc1LbhJA&s",
         "description": "Medley contínuo com transições ao vivo e participação da igreja."
+      },
+      "rhythm": {
+        "start": "medio",
+        "end": "medio"
       },
       "videoBroadcast": {
         "enabled": true,
@@ -2603,7 +2933,7 @@
       "recordedDate": "15 de Novembro de 2026",
       "recordedIsoDate": "2026-11-15",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Há 8 dias",
+      "recordedRelative": "Há 3 semanas",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20backup%20-%201511-bondade-de-deus.m4a",
       "defaultDurationSec": 701,
       "waveformPeaks": [
@@ -2728,7 +3058,7 @@
       ],
       "ministry": {
         "kicker": "MINISTRAÇÃO",
-        "name": "REC Music",
+        "name": "Rafael Lima",
         "role": "REC Music",
         "imageUrl": "https://i.ibb.co/rRMMVtth/37-FC1-E10-EEDE-48-A4-92-E7-8186-BFF2651-E.png",
         "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
@@ -2739,6 +3069,10 @@
         "subtitle": "Adoração Congregacional",
         "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEwfFhUYRiyXMdaw4_vWScNOFR3D09QkIXgv__kQ0ZdR3ijAJoIe_LfxM&s=10",
         "description": ""
+      },
+      "rhythm": {
+        "start": "medio",
+        "end": "medio"
       },
       "videoBroadcast": {
         "enabled": true,
@@ -2770,7 +3104,7 @@
       "recordedDate": "15 de Novembro de 2026",
       "recordedIsoDate": "2026-11-15",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Publicado há 8 dias",
+      "recordedRelative": "Há 3 semanas",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20backup%20-%201511-ele-%C3%A9-deus%20(copac.m4a",
       "defaultDurationSec": 737,
       "waveformPeaks": [
@@ -2918,7 +3252,7 @@
       ],
       "ministry": {
         "kicker": "MINISTRAÇÃO",
-        "name": "REC Music",
+        "name": "Rafael Lima",
         "role": "REC Music",
         "imageUrl": "https://i.ibb.co/y2c0bht/8-FE7-D426-A2-C9-4202-870-C-923-CBECD58-DC.png",
         "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
@@ -2929,6 +3263,10 @@
         "subtitle": "Adoração Congregacional",
         "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6fsPrWQX4VIdkLBX_MchFxiEiT1SHNMQOm2GxL-K-MA&s=10",
         "description": ""
+      },
+      "rhythm": {
+        "start": "medio",
+        "end": "medio"
       },
       "videoBroadcast": {
         "enabled": true,
