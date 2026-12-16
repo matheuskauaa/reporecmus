@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T00:49:19.932Z",
+  "updatedAt": "2026-12-16T01:03:42.337Z",
   "sessions": [
     {
       "id": "session-deus-esta-aqui-espirito-de-deus-voltemos-ao-inicio-e-ele",
@@ -22,8 +22,8 @@
       "recordedIsoDate": "2026-12-06",
       "relativeDateStyle": "gravado",
       "recordedRelative": "Publicado há 9 dias",
-      "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/0612%20ensino%20edu%202026-12-15%2021_12.opus",
-      "defaultDurationSec": 299,
+      "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/0612%20edu%20ensino.opus",
+      "defaultDurationSec": 298,
       "waveformPeaks": [
         0.48,
         0.62,
@@ -115,8 +115,8 @@
           "title": "É Ele",
           "artist": "Pr. Eduardo Santa Rita",
           "startSec": 214,
-          "endSec": 299,
-          "timeRangeLabel": "03:34 - 04:59",
+          "endSec": 298,
+          "timeRangeLabel": "03:34 - 04:58",
           "lyrics": [
             "E é Ele",
             "Por Ele que eu estou gastando a minha vida",
