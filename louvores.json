@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T03:28:13.669Z",
+  "updatedAt": "2026-12-17T03:36:56.354Z",
   "sessions": [
     {
       "id": "session-a-espera-de-jesus-nao-mais-escravos-eu-sei-ruja-o-leao-so-quero-",
@@ -16,18 +16,12 @@
         "À ESPERA DE JESUS",
         "NÃO MAIS ESCRAVOS",
         "EU SEI",
-        "RUJA O LEÃO",
-        "SÓ QUERO VER VOCÊ",
-        "REI E SANTO",
-        "SALMO 91",
-        "FOGO EM TEUS OLHOS",
-        "ACENDE OUTRA VEZ",
-        "TEU TOQUE"
+        "RUJA O LEÃO ..."
       ],
       "recordedDate": "12 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-12",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Publicado há 5 dias",
+      "recordedRelative": "Gravado há 5 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/VAC%20Eduarda%201.opus",
       "defaultDurationSec": 790,
       "waveformPeaks": [
