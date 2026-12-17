@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T20:29:04.345Z",
+  "updatedAt": "2026-12-17T20:31:32.744Z",
   "sessions": [
     {
       "id": "session-eu-tenho-voce-nao-ha-lugar",
@@ -167,7 +167,7 @@
         "NADA MAIS",
         "UMA VEZ",
         "DERRAMO MEU PERFUME",
-        "LOUVOR 04",
+        "VIM PARA ADORAR-TE",
         "DIGNO DE TUDO"
       ],
       "recordedDate": "13 de Dezembro de 2026",
@@ -299,7 +299,7 @@
         {
           "id": "edit-1797538508248",
           "number": "04",
-          "title": "Vim para Adorar-Te",
+          "title": "Vim Para Adorar-Te",
           "artist": "Tim Hughes",
           "startSec": 696,
           "endSec": 754,
