@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T06:13:28.765Z",
+  "updatedAt": "2026-12-18T06:37:56.783Z",
   "sessions": [
     {
       "id": "session-ele-e-deus-porque-ele-vive",
@@ -19,7 +19,7 @@
       "recordedDate": "13 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-13",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 4 dias",
+      "recordedRelative": "Gravado há 5 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/1312%20rafa%202.opus",
       "defaultDurationSec": 698,
       "tracks": [
@@ -60,7 +60,7 @@
           "endSec": 698,
           "timeRangeLabel": "10:43 - 11:38",
           "lyrics": [
-            "Porque Ele vive, posso crer no amanhã",
+            "Porque Ele vive, posso crer no",
             "Porque Ele vive, temor não há",
             "Mas eu bem sei, eu sei que a minha vida",
             "Está nas mãos do meu Jesus, que vivo está"
