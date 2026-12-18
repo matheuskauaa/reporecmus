@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T01:51:38.032Z",
+  "updatedAt": "2026-12-18T01:56:15.240Z",
   "sessions": [
     {
       "id": "session-ele-e-deus-porque-ele-vive",
@@ -8421,6 +8421,137 @@
       }
     },
     {
+      "id": "session-alfa-e-omega-ele-e-exaltado",
+      "slug": "alfa-e-omega-ele-e-exaltado",
+      "href": "/p/alfa-e-omega-ele-e-exaltado",
+      "isExample": false,
+      "createdAt": "2026-11-19T05:32:10.269Z",
+      "defaultTheme": "light",
+      "headerKicker": "GRAVAÇÃO AO VIVO",
+      "headerBrand": "REC Music",
+      "badgeLabel": "Culto de Celebração",
+      "titleParts": [
+        "ALFA E ÔMEGA",
+        "ELE É EXALTADO"
+      ],
+      "recordedDate": "27 de Setembro de 2026",
+      "recordedIsoDate": "2026-09-27",
+      "relativeDateStyle": "gravado",
+      "recordedRelative": "Há 2 meses",
+      "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20backup%20-%202709-omega-ele-exaltado.m4a",
+      "defaultDurationSec": 400,
+      "waveformPeaks": [
+        0.48,
+        0.62,
+        0.71,
+        0.78,
+        0.64,
+        0.88,
+        0.72,
+        0.65,
+        0.9,
+        0.92,
+        0.84,
+        0.95,
+        0.75,
+        0.83,
+        0.58,
+        0.8,
+        0.85,
+        0.94,
+        0.79,
+        0.86,
+        0.9,
+        0.98,
+        0.92,
+        0.97,
+        1,
+        0.85,
+        0.71,
+        0.68,
+        0.76,
+        0.93,
+        0.96,
+        0.66,
+        0.75,
+        0.84,
+        0.88,
+        0.65,
+        0.35,
+        0.41,
+        0.28,
+        0.32
+      ],
+      "tracks": [
+        {
+          "id": "edit-1795065855577-1",
+          "number": "01",
+          "title": "Alfa e Ômega",
+          "artist": "Julia Vitória",
+          "startSec": 0,
+          "endSec": 200,
+          "timeRangeLabel": "00:00 - 03:20",
+          "lyrics": [
+            "Te damos toda glória",
+            "Te adoro, meu Senhor",
+            "Tu és digno do louvor",
+            "-",
+            "És o Alfa e o Ômega",
+            "Te adoro, meu Senhor",
+            "Tu és digno do louvor"
+          ]
+        },
+        {
+          "id": "edit-1795066144206",
+          "number": "02",
+          "title": "Ele é Exaltado",
+          "artist": "Adhemar de Campos",
+          "startSec": 200,
+          "endSec": 400,
+          "timeRangeLabel": "03:20 - 06:40",
+          "lyrics": [
+            "Ele é exaltado, o Rei é exaltado nos céus",
+            "Eu o louvarei",
+            "Ele é exaltado, pra sempre exaltado",
+            "Seu nome louvarei",
+            "-",
+            "Ele é o Senhor, Sua verdade vai sempre reinar",
+            "Terra e céus glorificam Seu santo nome",
+            "Ele é exaltado, o Rei é exaltado nos céus"
+          ]
+        }
+      ],
+      "ministry": {
+        "kicker": "MINISTRAÇÃO",
+        "name": "Pr. Vinícius Diniz",
+        "role": "REC Music",
+        "imageUrl": "https://i.ibb.co/gbWD0S9M/CBC43-A97-75-F9-4386-BE43-D6-C44-B385-CC5.png",
+        "bio": ""
+      },
+      "styleCategory": {
+        "kicker": "ESTILO & RAIZ",
+        "name": "Clássico",
+        "subtitle": "Adoração Congregacional",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbqkT5Fm-fPZKdVxGDRlhnzLhltcG6rDPVCrRmDODEigEVjtDc14pS_rA&s=10",
+        "description": ""
+      },
+      "rhythm": {
+        "start": "calmo",
+        "end": "medio"
+      },
+      "videoBroadcast": {
+        "enabled": true,
+        "title": "Culto em Vídeo",
+        "subtitle": "Disponível no canal oficial",
+        "badge": "TRANSMISSÃO AO VIVO",
+        "ctaText": "Ir direto para o momento do louvor",
+        "timestampLabel": "Início em 56:55",
+        "thumbnailUrl": "https://i.ytimg.com/vi/5XVPyPgB6fY/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDbgGWYi1zUVYfTb1mThx1Z1xHtLA",
+        "videoUrl": "https://www.youtube.com/watch?v=5XVPyPgB6fY&t=7664s",
+        "notes": ""
+      }
+    },
+    {
       "id": "session-gratidao",
       "slug": "gratidao",
       "href": "/p/gratidao",
@@ -8555,137 +8686,6 @@
       }
     },
     {
-      "id": "session-alfa-e-omega-ele-e-exaltado",
-      "slug": "alfa-e-omega-ele-e-exaltado",
-      "href": "/p/alfa-e-omega-ele-e-exaltado",
-      "isExample": false,
-      "createdAt": "2026-11-19T05:32:10.269Z",
-      "defaultTheme": "light",
-      "headerKicker": "GRAVAÇÃO AO VIVO",
-      "headerBrand": "REC Music",
-      "badgeLabel": "Culto de Celebração",
-      "titleParts": [
-        "ALFA E ÔMEGA",
-        "ELE É EXALTADO"
-      ],
-      "recordedDate": "19 de Setembro de 2026",
-      "recordedIsoDate": "2026-09-19",
-      "relativeDateStyle": "gravado",
-      "recordedRelative": "Publicado há 2 meses",
-      "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20backup%20-%202709-omega-ele-exaltado.m4a",
-      "defaultDurationSec": 400,
-      "waveformPeaks": [
-        0.48,
-        0.62,
-        0.71,
-        0.78,
-        0.64,
-        0.88,
-        0.72,
-        0.65,
-        0.9,
-        0.92,
-        0.84,
-        0.95,
-        0.75,
-        0.83,
-        0.58,
-        0.8,
-        0.85,
-        0.94,
-        0.79,
-        0.86,
-        0.9,
-        0.98,
-        0.92,
-        0.97,
-        1,
-        0.85,
-        0.71,
-        0.68,
-        0.76,
-        0.93,
-        0.96,
-        0.66,
-        0.75,
-        0.84,
-        0.88,
-        0.65,
-        0.35,
-        0.41,
-        0.28,
-        0.32
-      ],
-      "tracks": [
-        {
-          "id": "edit-1795065855577-1",
-          "number": "01",
-          "title": "Alfa e Ômega",
-          "artist": "Julia Vitória",
-          "startSec": 0,
-          "endSec": 200,
-          "timeRangeLabel": "00:00 - 03:20",
-          "lyrics": [
-            "Te damos toda glória",
-            "Te adoro, meu Senhor",
-            "Tu és digno do louvor",
-            "-",
-            "És o Alfa e o Ômega",
-            "Te adoro, meu Senhor",
-            "Tu és digno do louvor"
-          ]
-        },
-        {
-          "id": "edit-1795066144206",
-          "number": "02",
-          "title": "Ele é Exaltado",
-          "artist": "Adhemar de Campos",
-          "startSec": 200,
-          "endSec": 400,
-          "timeRangeLabel": "03:20 - 06:40",
-          "lyrics": [
-            "Ele é exaltado, o Rei é exaltado nos céus",
-            "Eu o louvarei",
-            "Ele é exaltado, pra sempre exaltado",
-            "Seu nome louvarei",
-            "-",
-            "Ele é o Senhor, Sua verdade vai sempre reinar",
-            "Terra e céus glorificam Seu santo nome",
-            "Ele é exaltado, o Rei é exaltado nos céus"
-          ]
-        }
-      ],
-      "ministry": {
-        "kicker": "MINISTRAÇÃO",
-        "name": "Pr. Vinícius Diniz",
-        "role": "REC Music",
-        "imageUrl": "https://i.ibb.co/gbWD0S9M/CBC43-A97-75-F9-4386-BE43-D6-C44-B385-CC5.png",
-        "bio": ""
-      },
-      "styleCategory": {
-        "kicker": "ESTILO & RAIZ",
-        "name": "Clássico",
-        "subtitle": "Adoração Congregacional",
-        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbqkT5Fm-fPZKdVxGDRlhnzLhltcG6rDPVCrRmDODEigEVjtDc14pS_rA&s=10",
-        "description": ""
-      },
-      "rhythm": {
-        "start": "calmo",
-        "end": "medio"
-      },
-      "videoBroadcast": {
-        "enabled": true,
-        "title": "Culto em Vídeo",
-        "subtitle": "Disponível no canal oficial",
-        "badge": "TRANSMISSÃO AO VIVO",
-        "ctaText": "Ir direto para o momento do louvor",
-        "timestampLabel": "Início em 56:55",
-        "thumbnailUrl": "https://i.ytimg.com/vi/5XVPyPgB6fY/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDbgGWYi1zUVYfTb1mThx1Z1xHtLA",
-        "videoUrl": "https://www.youtube.com/watch?v=5XVPyPgB6fY&t=7664s",
-        "notes": ""
-      }
-    },
-    {
       "id": "session-digno-de-tudo-jesus-o-bom-amigo-cristo-o-fiel-amigo-foi-na-cruz-",
       "slug": "digno-de-tudo-jesus-o-bom-amigo-cristo-o-fiel-amigo-foi-na-cruz",
       "href": "/p/digno-de-tudo-jesus-o-bom-amigo-cristo-o-fiel-amigo-foi-na-cruz",
@@ -8704,10 +8704,10 @@
         "BREVE VEREI O BOM JESUS",
         "NO CÉU NÃO ENTRA PECADO"
       ],
-      "recordedDate": "18 de Setembro de 2026",
-      "recordedIsoDate": "2026-09-18",
+      "recordedDate": "13 de Setembro de 2026",
+      "recordedIsoDate": "2026-09-13",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 2 meses",
+      "recordedRelative": "Há 3 meses",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20backup%20-%201309%20Digno%20de%20Tudo.m4a",
       "defaultDurationSec": 443,
       "waveformPeaks": [
@@ -8986,6 +8986,10 @@
         "subtitle": "Adoração Congregacional",
         "imageUrl": "https://m.media-amazon.com/images/I/716UI3lFX2L._UF1000,1000_QL80_.jpg",
         "description": "Medley contínuo com transições ao vivo e participação da igreja."
+      },
+      "rhythm": {
+        "start": "calmo",
+        "end": "calmo"
       },
       "videoBroadcast": {
         "enabled": true,
