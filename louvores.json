@@ -1,7 +1,126 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T06:41:12.528Z",
+  "updatedAt": "2026-12-18T07:21:47.647Z",
   "sessions": [
+    {
+      "id": "session-nada-pode-calar-um-adorador",
+      "slug": "nada-pode-calar-um-adorador",
+      "href": "/p/nada-pode-calar-um-adorador",
+      "isExample": false,
+      "createdAt": "2026-12-18T07:16:21.850Z",
+      "defaultTheme": "light",
+      "headerKicker": "GRAVAÇÃO AO VIVO",
+      "headerBrand": "REC Music",
+      "badgeLabel": "Culto de Avivamento",
+      "titleParts": [
+        "NADA PODE CALAR UM ADORADOR"
+      ],
+      "recordedDate": "16 de Dezembro de 2026",
+      "recordedIsoDate": "2026-12-16",
+      "relativeDateStyle": "gravado",
+      "recordedRelative": "Há 2 dias",
+      "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/1612%20nada%20pode%20calar%20um%20adorador%202026-12-18%2004_13.opus",
+      "defaultDurationSec": 241,
+      "tracks": [
+        {
+          "id": "nw-tr-1797578130339-1",
+          "number": "01",
+          "title": "Nada Pode Calar Um Adorador",
+          "artist": "Eyshila",
+          "startSec": 0,
+          "endSec": 241,
+          "timeRangeLabel": "00:00 - 04:01",
+          "lyrics": [
+            "Adorador é tudo o que eu sou",
+            "Adorador, assim Deus me formou",
+            "E quem poderá calar a voz de um coração?",
+            "Se eu subir aos céus, eu sei que lá estás",
+            "Se eu mergulhar no mais profundo mar",
+            "Nunca poderei me ausentar do Teu olhar",
+            "Tu és o Deus que me sonda",
+            "Tu és o Deus que me vê",
+            "Não tenho todas as respostas",
+            "Mas de uma coisa sei",
+            "Por toda a minha vida Te adorarei",
+            "Adorar é o que sei",
+            "Adorar é o que sou",
+            "Nada pode calar um adorador",
+            "Não existem prisões",
+            "Que contenham a voz de quem Te adora, Senhor",
+            "Adorar é o que sei",
+            "Adorar é o que sou",
+            "Nada pode calar um adorador",
+            "Não existem prisões",
+            "Que contenham a voz de quem Te adora, Senhor",
+            "Se eu vencer (Te adoro)",
+            "Se eu perder (Te adoro)",
+            "Se eu subir (Te adoro)",
+            "Se eu descer",
+            "Te adorar é o meu prazer",
+            "Minha força vem do Senhor",
+            "Nada pode calar um adorador",
+            "Adorar é o que sei",
+            "Adorar é o que sou",
+            "Nada pode calar um adorador",
+            "Não existem prisões",
+            "Que contenham a voz de quem Te adora, Senhor",
+            "Adorar é o que sei",
+            "Adorar é o que sou",
+            "Nada pode calar um adorador",
+            "Não existem prisões",
+            "Que contenham a voz de quem Te adora",
+            "A voz de quem Te adora",
+            "A voz de quem Te adora, Senhor"
+          ]
+        }
+      ],
+      "ministry": {
+        "kicker": "MINISTRAÇÃO",
+        "name": "Pr. Vinícius Diniz",
+        "role": "REC Music",
+        "imageUrl": "https://i.ibb.co/5WqcTWps/O-Senhor-marcou-um-encontro-conosco-no-Culto-do-Avivamento-e-ministrou-aos-nossos-cora-es-que-E-png.jpg",
+        "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
+      },
+      "coverCrops": {
+        "hero": {
+          "x": 0,
+          "y": 22,
+          "zoom": 1.25
+        },
+        "card": {
+          "x": 0,
+          "y": 22,
+          "zoom": 1.25
+        },
+        "player": {
+          "x": 0,
+          "y": 22,
+          "zoom": 1.25
+        }
+      },
+      "styleCategory": {
+        "kicker": "ESTILO & RAIZ",
+        "name": "Clássico",
+        "subtitle": "Eyshila",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjr28oVmnIf_oIQa8nhsMNIfc21Oz7fnVndyEdS-ptfg&s=10dipgZsfhbCPT8yCH-l7uZ9sr3JLp_euLnefuI0mh7fWf7RieyBUjj9Qmp9jYZgovymRB9z81faazR_Mx3Majt-8fvgwBtD8BM5FQmlh8vwXD9AOhVbxHOI26O5yc9Yifpsji3uUw",
+        "description": "Medley contínuo com transições ao vivo e adoração congregacional."
+      },
+      "rhythm": {
+        "start": "medio",
+        "end": "medio"
+      },
+      "videoBroadcast": {
+        "enabled": true,
+        "title": "Culto em Vídeo",
+        "subtitle": "Canal Oficial",
+        "badge": "TRANSMISSÃO AO VIVO",
+        "ctaText": "Ir direto para o momento do louvor",
+        "timestampLabel": "Início em 1:24:02",
+        "thumbnailUrl": "https://i.ytimg.com/vi/JHVYeSFrOQ4/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLC-9cjMjw6_d1MvihdUFf9AMVoW9g",
+        "videoUrl": "https://www.youtube.com/live/h0vR1cvojLo?t=5042&is=64sPZIvd3PosgAHk",
+        "notes": "Registro integral do momento de adoração na transmissão ao vivo."
+      }
+    },
     {
       "id": "session-ele-e-deus-porque-ele-vive",
       "slug": "ele-e-deus-porque-ele-vive",
@@ -5968,7 +6087,7 @@
       "recordedDate": "28 de Outubro de 2026",
       "recordedIsoDate": "2026-10-28",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Culto há 4 semanas",
+      "recordedRelative": "Publicado há 1 mês",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%202810%20-%20sobre%20as%20aguas.opus",
       "defaultDurationSec": 573,
       "tracks": [
@@ -5976,7 +6095,7 @@
           "id": "edit-1794968135365-1",
           "number": "01",
           "title": "Sobre as Águas",
-          "artist": "Davi Sacer - 2007",
+          "artist": "Davi Sacer",
           "startSec": 0,
           "endSec": 217,
           "timeRangeLabel": "00:00 - 03:37",
@@ -6026,7 +6145,7 @@
           "id": "edit-1794968323040",
           "number": "02",
           "title": "Fiel A Mim",
-          "artist": "Eyshila - 2005",
+          "artist": "Eyshila",
           "startSec": 218,
           "endSec": 413,
           "timeRangeLabel": "03:38 - 06:53",
@@ -6068,7 +6187,7 @@
           "id": "edit-1794968363520",
           "number": "03",
           "title": "Nada Pode Calar Um Adorador",
-          "artist": "Eyshila - 2009",
+          "artist": "Eyshila",
           "startSec": 414,
           "endSec": 573,
           "timeRangeLabel": "06:54 - 09:33",
