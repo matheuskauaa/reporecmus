@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T07:25:40.905Z",
+  "updatedAt": "2026-12-18T07:40:42.967Z",
   "sessions": [
     {
       "id": "session-nada-pode-calar-um-adorador",
@@ -5202,7 +5202,7 @@
       "recordedDate": "22 de Novembro de 2026",
       "recordedIsoDate": "2026-11-22",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Culto há 4 dias",
+      "recordedRelative": "Gravado há 3 semanas",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%201122%20-%20vencendo%20vem%20jesus.m4a",
       "defaultDurationSec": 292,
       "tracks": [
@@ -5244,10 +5244,27 @@
       ],
       "ministry": {
         "kicker": "MINISTRAÇÃO",
-        "name": "REC Music",
+        "name": "Diác. Davi",
         "role": "REC Music",
-        "imageUrl": "https://i.ibb.co/67CvSFzs/FE3-B642-C-EE2-B-4023-BA77-60532-AC8-F056.png",
+        "imageUrl": "https://i.ibb.co/4gDCsDch/1797579515212.jpg",
         "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
+      },
+      "coverCrops": {
+        "hero": {
+          "x": 25,
+          "y": 19,
+          "zoom": 1.1
+        },
+        "card": {
+          "x": 25,
+          "y": 19,
+          "zoom": 1.1
+        },
+        "player": {
+          "x": 25,
+          "y": 19,
+          "zoom": 1.1
+        }
       },
       "styleCategory": {
         "kicker": "ESTILO & RAIZ",
