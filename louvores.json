@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T07:21:47.647Z",
+  "updatedAt": "2026-12-18T07:25:40.905Z",
   "sessions": [
     {
       "id": "session-nada-pode-calar-um-adorador",
@@ -84,12 +84,12 @@
       "coverCrops": {
         "hero": {
           "x": 0,
-          "y": 22,
+          "y": 9,
           "zoom": 1.25
         },
         "card": {
-          "x": 0,
-          "y": 22,
+          "x": 1,
+          "y": 20,
           "zoom": 1.25
         },
         "player": {
