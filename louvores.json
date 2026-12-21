@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T03:09:50.684Z",
+  "updatedAt": "2026-12-21T03:15:45.227Z",
   "sessions": [
     {
       "id": "session-nada-pode-calar-um-adorador",
@@ -6742,7 +6742,7 @@
         "kicker": "MINISTRAÇÃO",
         "name": "Pr. Vinícius Diniz",
         "role": "REC Music",
-        "imageUrl": "https://i.ibb.co/PGQ9MgN0/image.png",
+        "imageUrl": "https://pub-4a05fb2a0a004e51b6dbbbe20dd688c4.r2.dev/Image_1.webp",
         "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
       },
       "styleCategory": {
@@ -6828,7 +6828,7 @@
         "kicker": "MINISTRAÇÃO",
         "name": "Pr. Vinícius Diniz",
         "role": "REC Music",
-        "imageUrl": "https://i.ibb.co/FqX0LV5n/0-DD7-DFD7-75-D1-42-F4-8831-CB0-B89340-B42.png",
+        "imageUrl": "https://pub-4a05fb2a0a004e51b6dbbbe20dd688c4.r2.dev/0-dd7-dfd7-75-d1-42-f4-8831-cb0-b89340-b42.webp",
         "bio": ""
       },
       "styleCategory": {
@@ -6837,6 +6837,10 @@
         "subtitle": "Adoração Congregacional",
         "imageUrl": "https://cdn-images.dzcdn.net/images/cover/894d99cd2ea0edaf5e577ecc9941df94/0x1900-000000-80-0-0.jpg",
         "description": ""
+      },
+      "rhythm": {
+        "start": "medio",
+        "end": "medio"
       },
       "videoBroadcast": {
         "enabled": true,
@@ -6958,7 +6962,7 @@
         "kicker": "MINISTRAÇÃO",
         "name": "Pr. Vinícius Diniz",
         "role": "REC Music",
-        "imageUrl": "https://i.ibb.co/MKp53Q5/3-A616-A95-C507-420-E-A8-E6-36-F8537-A807-D.png",
+        "imageUrl": "https://pub-4a05fb2a0a004e51b6dbbbe20dd688c4.r2.dev/3-a616-a95-c507-420-e-a8-e6-36-f8537-a807-d.webp",
         "bio": ""
       },
       "styleCategory": {
@@ -7047,7 +7051,7 @@
         "kicker": "MINISTRAÇÃO",
         "name": "Pr. Vinícius Diniz",
         "role": "REC Music",
-        "imageUrl": "https://i.ibb.co/gbWD0S9M/CBC43-A97-75-F9-4386-BE43-D6-C44-B385-CC5.png",
+        "imageUrl": "https://pub-4a05fb2a0a004e51b6dbbbe20dd688c4.r2.dev/Cbc43-a97-75-f9-4386-be43-d6-c44-b385-cc5.webp",
         "bio": ""
       },
       "styleCategory": {
@@ -7143,7 +7147,7 @@
         "kicker": "MINISTRAÇÃO",
         "name": "Pr. Vinícius Diniz",
         "role": "REC Music",
-        "imageUrl": "https://i.ibb.co/cXhxWWz1/6-BEE74-B2-4240-45-C2-A770-712077-E90-A0-B.png",
+        "imageUrl": "https://pub-4a05fb2a0a004e51b6dbbbe20dd688c4.r2.dev/6-bee74-b2-4240-45-c2-a770-712077-e90-a0-b.webp",
         "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
       },
       "styleCategory": {
@@ -7152,6 +7156,10 @@
         "subtitle": "Adoração Congregacional",
         "imageUrl": "https://cdn-images.dzcdn.net/images/cover/3c6d3679280bef4758984d8a51414292/0x1900-000000-80-0-0.jpg",
         "description": "Medley contínuo com transições ao vivo e participação da igreja."
+      },
+      "rhythm": {
+        "start": "medio",
+        "end": "medio"
       },
       "videoBroadcast": {
         "enabled": true,
@@ -7415,7 +7423,7 @@
         "kicker": "MINISTRAÇÃO",
         "name": "Pr. Vinícius Diniz",
         "role": "REC Music",
-        "imageUrl": "https://i.ibb.co/Rf3Ttvt/AA4-A628-F-B100-40-F0-86-F4-0-E7-FA87-B1-C4-E.png",
+        "imageUrl": "https://pub-4a05fb2a0a004e51b6dbbbe20dd688c4.r2.dev/Aa4-a628-f-b100-40-f0-86-f4-0-e7-fa87-b1-c4-e.webp",
         "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
       },
       "styleCategory": {
@@ -7552,7 +7560,7 @@
         "kicker": "MINISTRAÇÃO",
         "name": "Pr. Vinícius Diniz",
         "role": "REC Music",
-        "imageUrl": "https://i.ibb.co/Rf3Ttvt/AA4-A628-F-B100-40-F0-86-F4-0-E7-FA87-B1-C4-E.png",
+        "imageUrl": "https://pub-4a05fb2a0a004e51b6dbbbe20dd688c4.r2.dev/Aa4-a628-f-b100-40-f0-86-f4-0-e7-fa87-b1-c4-e.webp",
         "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
       },
       "styleCategory": {
@@ -7561,6 +7569,10 @@
         "subtitle": "Adoração Congregacional",
         "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ13zLYjZVh8bsv9MLBGW50baBspfvRhspHeu1HRTlTtg&s",
         "description": "Medley contínuo com transições ao vivo e participação da igreja."
+      },
+      "rhythm": {
+        "start": "medio",
+        "end": "medio"
       },
       "videoBroadcast": {
         "enabled": true,
@@ -7626,7 +7638,7 @@
         "kicker": "MINISTRAÇÃO",
         "name": "Pr. Vinícius Diniz",
         "role": "REC Music",
-        "imageUrl": "https://i.ibb.co/ymfPLYM0/image.png",
+        "imageUrl": "https://pub-4a05fb2a0a004e51b6dbbbe20dd688c4.r2.dev/Image%20(1).webp",
         "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
       },
       "styleCategory": {
@@ -7721,7 +7733,7 @@
         "kicker": "MINISTRAÇÃO",
         "name": "Pr. Vinícius Diniz",
         "role": "REC Music",
-        "imageUrl": "https://i.ibb.co/DDHyz57d/59-DB0-C1-D-26-F7-4-BFB-8-EAD-26-D0794-E1-AC3-1.png",
+        "imageUrl": "https://pub-4a05fb2a0a004e51b6dbbbe20dd688c4.r2.dev/59-db0-c1-d-26-f7-4-bfb-8-ead-26-d0794-e1-ac3-1.webp",
         "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
       },
       "styleCategory": {
