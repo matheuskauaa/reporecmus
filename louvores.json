@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T01:31:56.448Z",
+  "updatedAt": "2026-12-22T01:56:49.932Z",
   "sessions": [
     {
       "id": "session-meu-deus-e-grande-ele-e-exaltado",
@@ -77,24 +77,24 @@
         "kicker": "MINISTRAÇÃO",
         "name": "Pr. Vinícius Diniz",
         "role": "REC Music",
-        "imageUrl": "https://pub-4a05fb2a0a004e51b6dbbbe20dd688c4.r2.dev/2012%20vinicius.webp",
+        "imageUrl": "https://pub-4a05fb2a0a004e51b6dbbbe20dd688c4.r2.dev/IMG_20261221_224734.webp",
         "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
       },
       "coverCrops": {
         "hero": {
-          "x": 100,
-          "y": 100,
-          "zoom": 1.2
+          "x": 65,
+          "y": 32,
+          "zoom": 1
         },
         "card": {
-          "x": 100,
-          "y": 100,
-          "zoom": 1.2
+          "x": 65,
+          "y": 32,
+          "zoom": 1
         },
         "player": {
-          "x": 100,
-          "y": 51,
-          "zoom": 1.2
+          "x": 65,
+          "y": 32,
+          "zoom": 1
         }
       },
       "styleCategory": {
@@ -117,6 +117,147 @@
         "timestampLabel": "Início em 55:35",
         "thumbnailUrl": "https://img.youtube.com/vi/2DmLLvi7uGs/maxresdefault.jpg",
         "videoUrl": "https://www.youtube.com/live/2DmLLvi7uGs?t=3335&is=kw2-grgagXtR6t89",
+        "notes": "Registro integral do momento de adoração na transmissão ao vivo."
+      }
+    },
+    {
+      "id": "session-um-novo-dia-gratidao-nao-ha-lugar",
+      "slug": "um-novo-dia-gratidao-nao-ha-lugar",
+      "href": "/p/um-novo-dia-gratidao-nao-ha-lugar",
+      "isExample": false,
+      "createdAt": "2026-12-22T01:56:41.577Z",
+      "defaultTheme": "light",
+      "headerKicker": "GRAVAÇÃO AO VIVO",
+      "headerBrand": "REC Music",
+      "badgeLabel": "Culto de Celebração",
+      "titleParts": [
+        "UM NOVO DIA",
+        "GRATIDÃO",
+        "NÃO HÁ LUGAR"
+      ],
+      "recordedDate": "20 de Dezembro de 2026",
+      "recordedIsoDate": "2026-12-20",
+      "relativeDateStyle": "gravado",
+      "recordedRelative": "Gravado há 2 dias",
+      "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/2012%20yasmin%202026-12-21%2022_37.opus",
+      "defaultDurationSec": 973,
+      "tracks": [
+        {
+          "id": "nw-tr-1797904279847-1",
+          "number": "01",
+          "title": "Um Novo Dia",
+          "artist": "Get Workship",
+          "startSec": 0,
+          "endSec": 372,
+          "timeRangeLabel": "00:00 - 06:12",
+          "lyrics": [
+            "Meu Senhor, eu só quero adorá-Lo",
+            "Você é tudo, é tudo, é tudo para mim",
+            "Meu Senhor, eu só quero adorá-Lo",
+            "Você é tudo, é tudo, é tudo para mim, oh",
+            "-",
+            "Novo dia recebi (aleluia)",
+            "Pra Te amar, ó Deus",
+            "E me trouxe até aqui",
+            "Para testemunhar",
+            "O que posso dizer (o que posso dizer)",
+            "(Senão aleluia) senão aleluia?",
+            "-",
+            "Sou grato, Cristo",
+            "Sou grato, Cristo (sou grato, Cristo)",
+            "Sou grato, Cristo",
+            "Novo dia recebi (recebi), recebi (oh, ah)",
+            "Recebi"
+          ]
+        },
+        {
+          "id": "nw-tr-1797904412827-2",
+          "number": "02",
+          "title": "Gratidão",
+          "artist": "Fhop music",
+          "startSec": 372,
+          "endSec": 659,
+          "timeRangeLabel": "06:12 - 10:59",
+          "lyrics": [
+            "Nada novo achei",
+            "Pra dizer então",
+            "Como expressar",
+            "Minha gratidão",
+            "-",
+            "Posso até cantar",
+            "Alguma canção",
+            "Que vai acabar",
+            "Mas a Tua, não",
+            "-",
+            "Então vou levantar",
+            "As minhas mãos e louvar",
+            "Pois tudo o que tenho é um",
+            "Aleluia, aleluia",
+            "-",
+            "Sei que é simples pra um Rei",
+            "Mas não tenho nada além",
+            "De um coração cantando",
+            "Aleluia, aleluia",
+            "-",
+            "Ei, meu coração, não se envergonhe",
+            "Cante essa canção",
+            "Pois sei que há fôlego nesses pulmões",
+            "Vamos, louve ao Senhor"
+          ]
+        },
+        {
+          "id": "nw-tr-1797904412828-3",
+          "number": "03",
+          "title": "Não Há Lugar",
+          "artist": "Messias Santos",
+          "startSec": 659,
+          "endSec": 973,
+          "timeRangeLabel": "10:59 - 16:13",
+          "lyrics": [
+            "Eu poderia estar em outro lugar",
+            "Mais não há lugar melhor",
+            "-",
+            "Não há lugar melhor",
+            "Não há lugar melhor",
+            "Não há lugar melhor",
+            "-",
+            "Que o seus braços",
+            "Que o seus braços",
+            "Que o seus braços",
+            "Que o seus braços",
+            "-",
+            "Jesus tu és lindo, incomparável, inexplicável",
+            "Jesus"
+          ]
+        }
+      ],
+      "ministry": {
+        "kicker": "MINISTRAÇÃO",
+        "name": "Yasmin Almeida",
+        "role": "REC Music",
+        "imageUrl": "https://pub-4a05fb2a0a004e51b6dbbbe20dd688c4.r2.dev/Gemini_Generated_Image_38bbba1d762dcac5.webp",
+        "bio": "Condução de louvor gravada ao vivo com ministração congregacional."
+      },
+      "styleCategory": {
+        "kicker": "ESTILO & RAIZ",
+        "name": "Contemporâneo",
+        "subtitle": "Get Workship",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRprMlDRbB_IHtxLTgGfoDi9-mWkIaTkHK6dsiAjNGiBA&s=10",
+        "description": "Medley contínuo com transições ao vivo e adoração congregacional."
+      },
+      "rhythm": {
+        "start": "medio",
+        "end": "medio"
+      },
+      "videoBroadcast": {
+        "enabled": true,
+        "title": "Culto em Vídeo",
+        "subtitle": "Canal Oficial",
+        "badge": "TRANSMISSÃO AO VIVO",
+        "ctaText": "Ir direto para o momento do louvor",
+        "timestampLabel": "Início em 04:26",
+        "thumbnailUrl": "https://img.youtube.com/vi/2DmLLvi7uGs/maxresdefault.jpg",
+        "videoUrl": "https://www.youtube.com/live/2DmLLvi7uGs?t=266&is=uH5ZIddPw5NJITFc",
         "notes": "Registro integral do momento de adoração na transmissão ao vivo."
       }
     },
