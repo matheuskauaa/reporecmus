@@ -1,1 +1,27 @@
-
+{
+  "version": 1,
+  "updatedAt": "2026-12-23T19:24:24.671Z",
+  "recados": [
+    {
+      "id": "rec-1798052372462",
+      "prefixLabel": "Cantata de",
+      "title": "Natal",
+      "serviceTypeMatch": "Culto de Celebração",
+      "preacher": "Pr. Vinícius Diniz",
+      "dateIso": "2026-12-23",
+      "timeStr": "19:30",
+      "imageUrl": "https://pub-29df6fdbc3a14376bdafe29c3ebdd2e7.r2.dev/Iphone%2018%20Pro%20-%201%20(1).webp",
+      "showBannerOnPlay": true,
+      "playlistTarget": {
+        "kind": "culto",
+        "value": "Culto de Celebração"
+      },
+      "palettePreset": "celebracao",
+      "titleFontSizePx": 65,
+      "subtitleSizePx": 22,
+      "titleTracking": "tight",
+      "notes": "",
+      "updatedAt": "2026-12-23T19:24:00.367Z"
+    }
+  ]
+}
