@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T21:16:23.339Z",
+  "updatedAt": "2026-12-23T21:18:13.717Z",
   "recados": [
     {
       "id": "rec-1798060455611",
@@ -25,15 +25,15 @@
       },
       "calendarCrop": {
         "zoom": 1,
-        "posX": 50,
-        "posY": 50
+        "posX": 36.7,
+        "posY": 23
       },
       "calendarWeekdaySize": 90,
       "titleFontSizePx": 48,
       "subtitleSizePx": 16,
       "titleTracking": "normal",
       "notes": "",
-      "updatedAt": "2026-12-23T21:16:18.362Z"
+      "updatedAt": "2026-12-23T21:17:57.346Z"
     },
     {
       "id": "rec-1798059638910",
