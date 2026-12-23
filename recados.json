@@ -1,7 +1,73 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T20:05:29.962Z",
+  "updatedAt": "2026-12-23T21:16:23.339Z",
   "recados": [
+    {
+      "id": "rec-1798060455611",
+      "prefixLabel": "Culto de",
+      "title": "Celebração",
+      "serviceTypeMatch": "Culto de Celebração",
+      "preacher": "Pr. Lucas Acioli",
+      "dateIso": "2026-12-27",
+      "timeStr": "18:00",
+      "imageUrl": "https://pub-29df6fdbc3a14376bdafe29c3ebdd2e7.r2.dev/O%20Senhor%20%C3%89%20O%20Deus%20Que%20Nos%20V%C3%AA!%20%F0%9F%99%8F%F0%9F%8F%BBtivemos%20Um%20Culto%20Do%20Avivamento%20Em%20Que%20Deus%20Falou%20Tremendamente%20E.webp",
+      "showBannerOnPlay": true,
+      "playlistTarget": {
+        "kind": "culto",
+        "value": "Culto de Celebração"
+      },
+      "palettePreset": "celebracao",
+      "customBgColor": "#131514",
+      "bannerCrop": {
+        "zoom": 1,
+        "posX": 50,
+        "posY": 50
+      },
+      "calendarCrop": {
+        "zoom": 1,
+        "posX": 50,
+        "posY": 50
+      },
+      "calendarWeekdaySize": 90,
+      "titleFontSizePx": 48,
+      "subtitleSizePx": 16,
+      "titleTracking": "normal",
+      "notes": "",
+      "updatedAt": "2026-12-23T21:16:18.362Z"
+    },
+    {
+      "id": "rec-1798059638910",
+      "prefixLabel": "Culto de",
+      "title": "Ensino",
+      "serviceTypeMatch": "Culto de Ensino",
+      "preacher": "Pr. Lucas Acioli",
+      "dateIso": "2026-12-27",
+      "timeStr": "09:30",
+      "imageUrl": "https://pub-29df6fdbc3a14376bdafe29c3ebdd2e7.r2.dev/Deus%20Est%C3%A1%20Alinhando%20A%20Nossa%20Vis%C3%A3o%2C%20Mas%20Tamb%C3%A9m%20Est%C3%A1%20Cegando%20O%20Inimigo%2C%20Nos%20Escondendo%20E%20Dando%20Liv.webp",
+      "showBannerOnPlay": true,
+      "playlistTarget": {
+        "kind": "culto",
+        "value": "Culto de Ensino"
+      },
+      "palettePreset": "ensino",
+      "customBgColor": "#060E27",
+      "bannerCrop": {
+        "zoom": 1,
+        "posX": 71.8,
+        "posY": 45
+      },
+      "calendarCrop": {
+        "zoom": 1,
+        "posX": 49.4,
+        "posY": 13.7
+      },
+      "calendarWeekdaySize": 90,
+      "titleFontSizePx": 52,
+      "subtitleSizePx": 16,
+      "titleTracking": "normal",
+      "notes": "",
+      "updatedAt": "2026-12-23T21:14:15.611Z"
+    },
     {
       "id": "rec-1798052372462",
       "prefixLabel": "Cantata de",
