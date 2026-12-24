@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T02:57:45.321Z",
+  "updatedAt": "2026-12-24T03:04:41.150Z",
   "recados": [
     {
       "id": "rec-1798080212742",
@@ -20,11 +20,11 @@
       "customBgColor": "#702B08",
       "bannerCrop": {
         "zoom": 1.1,
-        "posX": 56.9,
-        "posY": 28.4
+        "posX": 55.7,
+        "posY": 12.6
       },
       "calendarCrop": {
-        "zoom": 1.25,
+        "zoom": 1.15,
         "posX": 61.2,
         "posY": 19.4
       },
@@ -33,7 +33,7 @@
       "subtitleSizePx": 21,
       "titleTracking": "normal",
       "notes": "",
-      "updatedAt": "2026-12-24T02:57:15.804Z"
+      "updatedAt": "2026-12-24T03:04:37.900Z"
     },
     {
       "id": "rec-1798060455611",
