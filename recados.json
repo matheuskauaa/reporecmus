@@ -1,7 +1,40 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T21:21:27.416Z",
+  "updatedAt": "2026-12-24T02:57:45.321Z",
   "recados": [
+    {
+      "id": "rec-1798080212742",
+      "prefixLabel": "Culto da",
+      "title": "Virada de ano",
+      "serviceTypeMatch": "Culto de Celebração",
+      "preacher": "Pr. Vinícius Diniz",
+      "dateIso": "2026-12-31",
+      "timeStr": "21:30",
+      "imageUrl": "https://pub-29df6fdbc3a14376bdafe29c3ebdd2e7.r2.dev/Group%202.webp",
+      "showBannerOnPlay": true,
+      "playlistTarget": {
+        "kind": "culto",
+        "value": "Culto de Celebração"
+      },
+      "palettePreset": "celebracao",
+      "customBgColor": "#702B08",
+      "bannerCrop": {
+        "zoom": 1.1,
+        "posX": 56.9,
+        "posY": 28.4
+      },
+      "calendarCrop": {
+        "zoom": 1.25,
+        "posX": 61.2,
+        "posY": 19.4
+      },
+      "calendarWeekdaySize": 105,
+      "titleFontSizePx": 50,
+      "subtitleSizePx": 21,
+      "titleTracking": "normal",
+      "notes": "",
+      "updatedAt": "2026-12-24T02:57:15.804Z"
+    },
     {
       "id": "rec-1798060455611",
       "prefixLabel": "Culto de",
@@ -67,39 +100,6 @@
       "titleTracking": "normal",
       "notes": "",
       "updatedAt": "2026-12-23T21:14:15.611Z"
-    },
-    {
-      "id": "rec-1798052372462",
-      "prefixLabel": "Cantata de",
-      "title": "Natal",
-      "serviceTypeMatch": "Culto de Celebração",
-      "preacher": "Pr. Vinícius Diniz",
-      "dateIso": "2026-12-23",
-      "timeStr": "19:30",
-      "imageUrl": "https://pub-29df6fdbc3a14376bdafe29c3ebdd2e7.r2.dev/Iphone%2018%20Pro%20-%201%20(1).webp",
-      "showBannerOnPlay": true,
-      "playlistTarget": {
-        "kind": "culto",
-        "value": "Culto de Celebração"
-      },
-      "palettePreset": "celebracao",
-      "customBgColor": "#010A1C",
-      "bannerCrop": {
-        "zoom": 1,
-        "posX": 50,
-        "posY": 50
-      },
-      "calendarCrop": {
-        "zoom": 1,
-        "posX": 40.7,
-        "posY": 24.6
-      },
-      "calendarWeekdaySize": 95,
-      "titleFontSizePx": 68,
-      "subtitleSizePx": 24,
-      "titleTracking": "tight",
-      "notes": "",
-      "updatedAt": "2026-12-23T20:05:27.127Z"
     }
   ]
 }
