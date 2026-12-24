@@ -1,7 +1,40 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T03:04:41.150Z",
+  "updatedAt": "2026-12-24T03:16:07.895Z",
   "recados": [
+    {
+      "id": "rec-1798081035806",
+      "prefixLabel": "Culto",
+      "title": "Priorizando 2027",
+      "serviceTypeMatch": "Culto de Avivamento",
+      "preacher": "Pr. Vinícius Diniz",
+      "dateIso": "2027-01-03",
+      "timeStr": "18:00",
+      "imageUrl": "https://pub-29df6fdbc3a14376bdafe29c3ebdd2e7.r2.dev/Imagem_65d88309.webp",
+      "showBannerOnPlay": true,
+      "playlistTarget": {
+        "kind": "culto",
+        "value": "Culto de Avivamento"
+      },
+      "palettePreset": "celebracao",
+      "customBgColor": "#620001",
+      "bannerCrop": {
+        "zoom": 1,
+        "posX": 52.2,
+        "posY": 100
+      },
+      "calendarCrop": {
+        "zoom": 1.05,
+        "posX": 44.7,
+        "posY": 30.6
+      },
+      "calendarWeekdaySize": 95,
+      "titleFontSizePx": 44,
+      "subtitleSizePx": 18,
+      "titleTracking": "normal",
+      "notes": "",
+      "updatedAt": "2026-12-24T03:14:58.453Z"
+    },
     {
       "id": "rec-1798080212742",
       "prefixLabel": "Culto da",
@@ -20,11 +53,11 @@
       "customBgColor": "#702B08",
       "bannerCrop": {
         "zoom": 1.1,
-        "posX": 55.7,
-        "posY": 12.6
+        "posX": 56.9,
+        "posY": 28.4
       },
       "calendarCrop": {
-        "zoom": 1.15,
+        "zoom": 1.25,
         "posX": 61.2,
         "posY": 19.4
       },
@@ -33,7 +66,7 @@
       "subtitleSizePx": 21,
       "titleTracking": "normal",
       "notes": "",
-      "updatedAt": "2026-12-24T03:04:37.900Z"
+      "updatedAt": "2026-12-24T02:57:15.804Z"
     },
     {
       "id": "rec-1798060455611",
