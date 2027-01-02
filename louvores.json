@@ -1,7 +1,115 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T20:39:22.892Z",
+  "updatedAt": "2027-01-02T00:59:03.379Z",
   "sessions": [
+    {
+      "id": "session-louve",
+      "slug": "louve",
+      "href": "/p/louve",
+      "isExample": false,
+      "createdAt": "2027-01-02T00:58:57.732Z",
+      "defaultTheme": "light",
+      "headerKicker": "GRAVAÇÃO AO VIVO",
+      "headerBrand": "REC Music",
+      "badgeLabel": "Culto de Celebração",
+      "titleParts": [
+        "LOUVE"
+      ],
+      "recordedDate": "31 de Dezembro de 2026",
+      "recordedIsoDate": "2026-12-31",
+      "relativeDateStyle": "gravado",
+      "recordedRelative": "Gravado há 2 dias",
+      "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20rec%20-%203112%20rafa%201.opus",
+      "defaultDurationSec": 247,
+      "tracks": [
+        {
+          "id": "nw-tr-1798851227347-1",
+          "number": "01",
+          "title": "Louve",
+          "artist": "Lukas Agustinho",
+          "startSec": 0,
+          "endSec": 247,
+          "timeRangeLabel": "00:00 - 04:07",
+          "lyrics": [
+            "Eu louvo nos vales, louvo nos montes",
+            "Louvo no dia e louvo na noite",
+            "Eu louvo se vejo que estou cercado",
+            "Pois meus inimigos serão derrotados",
+            "-",
+            "Enquanto eu viver",
+            "Minh'alma irá cantar",
+            "Louve ao Senhor, todo o meu ser",
+            "Louve ao Senhor, todo o meu ser",
+            "-",
+            "Eu louvo se vejo e louvo se não",
+            "Eu louvo pois sei que estou em Tuas mãos",
+            "Guerreio louvando em adoração",
+            "Com o meu louvor, muralhas cairão",
+            "-",
+            "Não vou me calar",
+            "Meu Deus vivo está",
+            "Como não Te adorar?",
+            "Louve ao Senhor, todo o meu ser",
+            "-",
+            "Louvo ao Rei, louvo ao Senhor",
+            "Louvo o Cristo que ressuscitou",
+            "Louvo Aquele que é Justo e Fiel",
+            "O Deus Soberano na Terra e no Céu",
+            "-",
+            "Louve ao Senhor, todo o meu ser",
+            "Louve ao Senhor, todo o meu ser",
+            "Louve ao Senhor, todo o meu ser",
+            "Louve ao Senhor, todo o meu ser"
+          ]
+        }
+      ],
+      "ministry": {
+        "kicker": "MINISTRAÇÃO",
+        "name": "Rafael Lima",
+        "role": "REC Music",
+        "imageUrl": "https://pub-4a05fb2a0a004e51b6dbbbe20dd688c4.r2.dev/Image%2013.webp",
+        "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
+      },
+      "coverCrops": {
+        "hero": {
+          "x": 49,
+          "y": 21,
+          "zoom": 1
+        },
+        "card": {
+          "x": 50,
+          "y": 18,
+          "zoom": 1
+        },
+        "player": {
+          "x": 50,
+          "y": 18,
+          "zoom": 1
+        }
+      },
+      "styleCategory": {
+        "kicker": "ESTILO & RAIZ",
+        "name": "Contemporâneo",
+        "subtitle": "Lukas Agustinho",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPW_M_TuuLsM-9HoTm0cT7IodjdiJTt5xeSuTAKDJ9NsGyQ1E6TTjQntI&s=10",
+        "description": "Medley contínuo com transições ao vivo e adoração congregacional."
+      },
+      "rhythm": {
+        "start": "agitado",
+        "end": "agitado"
+      },
+      "videoBroadcast": {
+        "enabled": true,
+        "title": "Culto em Vídeo",
+        "subtitle": "Canal Oficial",
+        "badge": "TRANSMISSÃO AO VIVO",
+        "ctaText": "Ir direto para o momento do louvor",
+        "timestampLabel": "Início em 31:20",
+        "thumbnailUrl": "https://i.ytimg.com/vi/kG0IAJWSkys/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDMLVUTCjiRKeYyv6vrxC-l00o9bQ",
+        "videoUrl": "https://www.youtube.com/live/kG0IAJWSkys?t=1880",
+        "notes": "Registro integral do momento de adoração na transmissão ao vivo."
+      }
+    },
     {
       "id": "session-emaus-grande-e-o-senhor",
       "slug": "emaus-grande-e-o-senhor",
@@ -19,7 +127,7 @@
       "recordedDate": "27 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-27",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 1 dia",
+      "recordedRelative": "Gravado há 6 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20rec%20-%202712%20manha(1).opus",
       "defaultDurationSec": 455,
       "tracks": [
@@ -131,7 +239,7 @@
       "recordedDate": "27 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-27",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 1 dia",
+      "recordedRelative": "Gravado há 6 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20rec%20-%202712%20noite%202.opus",
       "defaultDurationSec": 532,
       "tracks": [
@@ -408,7 +516,7 @@
       "recordedDate": "27 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-27",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 1 dia",
+      "recordedRelative": "Gravado há 6 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20rec%20-%202712%20noite%201.opus",
       "defaultDurationSec": 598,
       "tracks": [
@@ -564,7 +672,7 @@
       "recordedDate": "20 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-20",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 8 dias",
+      "recordedRelative": "Gravado há 13 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/2012%20vini%201.opus",
       "defaultDurationSec": 543,
       "tracks": [
@@ -683,7 +791,7 @@
       "recordedDate": "20 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-20",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 8 dias",
+      "recordedRelative": "Gravado há 13 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/2012%20yasmin%202026-12-21%2022_37.opus",
       "defaultDurationSec": 973,
       "tracks": [
@@ -822,7 +930,7 @@
       "recordedDate": "16 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-16",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 12 dias",
+      "recordedRelative": "Gravado há 17 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/1612%20nada%20pode%20calar%20um%20adorador%202026-12-18%2004_13.opus",
       "defaultDurationSec": 241,
       "tracks": [
@@ -942,7 +1050,7 @@
       "recordedDate": "13 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-13",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 15 dias",
+      "recordedRelative": "Gravado há 20 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/1312%20rafa%202.opus",
       "defaultDurationSec": 698,
       "tracks": [
@@ -1038,7 +1146,7 @@
       "recordedDate": "13 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-13",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 15 dias",
+      "recordedRelative": "Gravado há 20 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/1312%20rafa%203.opus",
       "defaultDurationSec": 310,
       "tracks": [
@@ -1164,7 +1272,7 @@
       "recordedDate": "13 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-13",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 15 dias",
+      "recordedRelative": "Gravado há 20 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/1312%20vini%20manha.opus",
       "defaultDurationSec": 557,
       "tracks": [
@@ -1276,7 +1384,7 @@
       "recordedDate": "13 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-13",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 15 dias",
+      "recordedRelative": "Gravado há 20 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/1312%20final.opus",
       "defaultDurationSec": 854,
       "tracks": [
@@ -1445,7 +1553,7 @@
       "recordedDate": "13 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-13",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 15 dias",
+      "recordedRelative": "Gravado há 20 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/1312%20virgilio%20manha.opus",
       "defaultDurationSec": 979,
       "tracks": [
@@ -1617,7 +1725,7 @@
       "recordedDate": "13 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-13",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 15 dias",
+      "recordedRelative": "Gravado há 20 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/1312%20vini%201.opus",
       "defaultDurationSec": 326,
       "tracks": [
@@ -1734,7 +1842,7 @@
       "recordedDate": "13 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-13",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 15 dias",
+      "recordedRelative": "Gravado há 20 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/1312%20rafa%201.opus",
       "defaultDurationSec": 864,
       "tracks": [
@@ -1880,7 +1988,7 @@
       "recordedDate": "12 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-12",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 16 dias",
+      "recordedRelative": "Gravado há 21 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/VAC%20Eduarda%201.opus",
       "defaultDurationSec": 790,
       "tracks": [
@@ -2145,7 +2253,7 @@
       "recordedDate": "12 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-12",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 16 dias",
+      "recordedRelative": "Gravado há 21 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/VAC%20carlos%201.opus",
       "defaultDurationSec": 650,
       "tracks": [
@@ -2337,7 +2445,7 @@
       "recordedDate": "12 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-12",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 16 dias",
+      "recordedRelative": "Gravado há 21 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/VAC%20cristo%20rafa.opus",
       "defaultDurationSec": 663,
       "tracks": [
@@ -2424,7 +2532,7 @@
       "recordedDate": "12 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-12",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 16 dias",
+      "recordedRelative": "Gravado há 21 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/VAC%20carlos%202.opus",
       "defaultDurationSec": 465,
       "tracks": [
@@ -2572,7 +2680,7 @@
       "recordedDate": "12 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-12",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 16 dias",
+      "recordedRelative": "Gravado há 21 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/VAC%20vigilia%201%20.opus",
       "defaultDurationSec": 642,
       "tracks": [
@@ -2687,7 +2795,7 @@
       "recordedDate": "12 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-12",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 16 dias",
+      "recordedRelative": "Gravado há 21 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20rec%20-%20vigilhao%20oziel.opus",
       "defaultDurationSec": 816,
       "tracks": [
@@ -3159,7 +3267,7 @@
       "recordedDate": "12 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-12",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 16 dias",
+      "recordedRelative": "Gravado há 21 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/VAC%20rafa%202.opus",
       "defaultDurationSec": 536,
       "tracks": [
@@ -3292,7 +3400,7 @@
       "recordedDate": "12 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-12",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 16 dias",
+      "recordedRelative": "Gravado há 21 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/VAC%20eduarda%202.opus",
       "defaultDurationSec": 807,
       "tracks": [
@@ -3471,7 +3579,7 @@
       "recordedDate": "12 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-12",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 16 dias",
+      "recordedRelative": "Gravado há 21 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/VAC%20vini%20sublime.opus",
       "defaultDurationSec": 435,
       "tracks": [
@@ -3556,7 +3664,7 @@
       "recordedDate": "12 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-12",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 16 dias",
+      "recordedRelative": "Gravado há 21 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/VAC%20rafa%201%20.opus",
       "defaultDurationSec": 523,
       "tracks": [
@@ -3691,7 +3799,7 @@
       "recordedDate": "11 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-11",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 17 dias",
+      "recordedRelative": "Gravado há 22 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/VAC%20vinid.opus",
       "defaultDurationSec": 518,
       "tracks": [
@@ -3792,7 +3900,7 @@
       "recordedDate": "09 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-09",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 19 dias",
+      "recordedRelative": "Gravado há 24 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/0912%20aviva%201.opus",
       "defaultDurationSec": 839,
       "tracks": [
@@ -3890,7 +3998,7 @@
       "recordedDate": "09 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-09",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 19 dias",
+      "recordedRelative": "Gravado há 24 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/0912%20bondade%20de%20deus.opus",
       "defaultDurationSec": 183,
       "tracks": [
@@ -3966,7 +4074,7 @@
       "recordedDate": "06 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-06",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 22 dias",
+      "recordedRelative": "Gravado há 27 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/0612%20celebra%201%202026-12-16%2002_07.opus",
       "defaultDurationSec": 753,
       "tracks": [
@@ -4068,7 +4176,7 @@
       "recordedDate": "06 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-06",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 22 dias",
+      "recordedRelative": "Gravado há 27 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/0612%20edu%20ensino.opus",
       "defaultDurationSec": 298,
       "tracks": [
@@ -4186,7 +4294,7 @@
       "recordedDate": "06 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-06",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 22 dias",
+      "recordedRelative": "Gravado há 27 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/0612%20celebra%202%202026-12-16%2002_07.opus",
       "defaultDurationSec": 915,
       "tracks": [
@@ -4357,7 +4465,7 @@
       "recordedDate": "06 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-06",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 22 dias",
+      "recordedRelative": "Gravado há 27 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/0612%20celebra%203%202026-12-16%2002_08.opus",
       "defaultDurationSec": 301,
       "tracks": [
@@ -4488,7 +4596,7 @@
       "recordedDate": "06 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-06",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 22 dias",
+      "recordedRelative": "Gravado há 27 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/0612%20ensino%201%202026-12-15%2021_11.opus",
       "defaultDurationSec": 1055,
       "tracks": [
@@ -4622,7 +4730,7 @@
       "recordedDate": "02 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-02",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 26 dias",
+      "recordedRelative": "Gravado há 31 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%200212%20-%20em%20tua%20presen%C3%A7a.opus",
       "defaultDurationSec": 828,
       "tracks": [
@@ -4754,7 +4862,7 @@
       "recordedDate": "02 de Dezembro de 2026",
       "recordedIsoDate": "2026-12-02",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 26 dias",
+      "recordedRelative": "Gravado há 31 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20rec%20-%200212%20yahee.opus",
       "defaultDurationSec": 539,
       "tracks": [
@@ -4856,7 +4964,7 @@
       "recordedDate": "29 de Novembro de 2026",
       "recordedIsoDate": "2026-11-29",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 29 dias",
+      "recordedRelative": "Gravado há 34 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%202911%20-%20final.opus",
       "defaultDurationSec": 183,
       "tracks": [
@@ -4990,7 +5098,7 @@
       "recordedDate": "29 de Novembro de 2026",
       "recordedIsoDate": "2026-11-29",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 29 dias",
+      "recordedRelative": "Gravado há 34 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%202911%20-%20que%20ele%20cres%C3%A7a.opus",
       "defaultDurationSec": 639,
       "tracks": [
@@ -5109,7 +5217,7 @@
       "recordedDate": "29 de Novembro de 2026",
       "recordedIsoDate": "2026-11-29",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 29 dias",
+      "recordedRelative": "Gravado há 34 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%202911%20-%20quem%20%C3%A9%20esse.opus",
       "defaultDurationSec": 517,
       "tracks": [
@@ -5255,7 +5363,7 @@
       "recordedDate": "29 de Novembro de 2026",
       "recordedIsoDate": "2026-11-29",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 29 dias",
+      "recordedRelative": "Gravado há 34 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%202911%20-%20sonda%20me.opus",
       "defaultDurationSec": 451,
       "tracks": [
@@ -5386,7 +5494,7 @@
       "recordedDate": "29 de Novembro de 2026",
       "recordedIsoDate": "2026-11-29",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 29 dias",
+      "recordedRelative": "Gravado há 34 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%202911%20-%20tua%20gra%C3%A7a%20me%20basta.opus",
       "defaultDurationSec": 537,
       "tracks": [
@@ -5496,7 +5604,7 @@
       "recordedDate": "29 de Novembro de 2026",
       "recordedIsoDate": "2026-11-29",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 29 dias",
+      "recordedRelative": "Gravado há 34 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%202911%20-%20tudo%20%C3%A9%20perda.opus",
       "defaultDurationSec": 895,
       "tracks": [
@@ -5668,7 +5776,7 @@
       "recordedDate": "25 de Novembro de 2026",
       "recordedIsoDate": "2026-11-25",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 33 dias",
+      "recordedRelative": "Gravado há 38 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%202511%20-%20%C3%A9%20ele.opus",
       "defaultDurationSec": 762,
       "tracks": [
@@ -5853,7 +5961,7 @@
       "recordedDate": "25 de Novembro de 2026",
       "recordedIsoDate": "2026-11-25",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 33 dias",
+      "recordedRelative": "Gravado há 38 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%202511%20-%20tu%20es.opus",
       "defaultDurationSec": 725,
       "tracks": [
@@ -5970,7 +6078,7 @@
       "recordedDate": "22 de Novembro de 2026",
       "recordedIsoDate": "2026-11-22",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 36 dias",
+      "recordedRelative": "Gravado há 41 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20rec%20-%202211%20rafa.m4a",
       "defaultDurationSec": 1503,
       "tracks": [
@@ -6186,7 +6294,7 @@
       "recordedDate": "22 de Novembro de 2026",
       "recordedIsoDate": "2026-11-22",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 36 dias",
+      "recordedRelative": "Gravado há 41 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%201122%20-%20Deus%20est%C3%A1%20aqui.m4a",
       "defaultDurationSec": 239,
       "tracks": [
@@ -6276,7 +6384,7 @@
       "recordedDate": "22 de Novembro de 2026",
       "recordedIsoDate": "2026-11-22",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 36 dias",
+      "recordedRelative": "Gravado há 41 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%202211%20-%20tua%20voz%20me%20chama.m4a",
       "defaultDurationSec": 416,
       "tracks": [
@@ -6368,7 +6476,7 @@
       "recordedDate": "22 de Novembro de 2026",
       "recordedIsoDate": "2026-11-22",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 36 dias",
+      "recordedRelative": "Gravado há 41 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%202211%20-%20poderoso%20deus.m4a",
       "defaultDurationSec": 875,
       "tracks": [
@@ -6484,7 +6592,7 @@
       "recordedDate": "22 de Novembro de 2026",
       "recordedIsoDate": "2026-11-22",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 36 dias",
+      "recordedRelative": "Gravado há 41 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%201122%20-%20vencendo%20vem%20jesus.m4a",
       "defaultDurationSec": 292,
       "tracks": [
@@ -6589,7 +6697,7 @@
       "recordedDate": "18 de Novembro de 2026",
       "recordedIsoDate": "2026-11-18",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 40 dias",
+      "recordedRelative": "Gravado há 45 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20backup%20-%201911-fogo-dos-teus-olhos.m4a",
       "defaultDurationSec": 616,
       "tracks": [
@@ -6711,7 +6819,7 @@
       "recordedDate": "18 de Novembro de 2026",
       "recordedIsoDate": "2026-11-18",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 40 dias",
+      "recordedRelative": "Gravado há 45 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20backup%20-%201811-sublime.m4a",
       "defaultDurationSec": 684,
       "tracks": [
@@ -6842,7 +6950,7 @@
       "recordedDate": "15 de Novembro de 2026",
       "recordedIsoDate": "2026-11-15",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 43 dias",
+      "recordedRelative": "Gravado há 48 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20backup%20-%201511-bondade-de-deus.m4a",
       "defaultDurationSec": 701,
       "tracks": [
@@ -6971,7 +7079,7 @@
       "recordedDate": "15 de Novembro de 2026",
       "recordedIsoDate": "2026-11-15",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 43 dias",
+      "recordedRelative": "Gravado há 48 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20backup%20-%201511-ele-%C3%A9-deus%20(copac.m4a",
       "defaultDurationSec": 737,
       "tracks": [
@@ -7122,7 +7230,7 @@
       "recordedDate": "15 de Novembro de 2026",
       "recordedIsoDate": "2026-11-15",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 43 dias",
+      "recordedRelative": "Gravado há 48 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/1511%20-%20voltemos%20ao%20inicio.AAC",
       "defaultDurationSec": 427,
       "tracks": [
@@ -7208,7 +7316,7 @@
       "recordedDate": "15 de Novembro de 2026",
       "recordedIsoDate": "2026-11-15",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 43 dias",
+      "recordedRelative": "Gravado há 48 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20backup%20-%201511%20Yeshua.m4a",
       "defaultDurationSec": 362,
       "tracks": [
@@ -7287,7 +7395,7 @@
       "recordedDate": "08 de Novembro de 2026",
       "recordedIsoDate": "2026-11-08",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 50 dias",
+      "recordedRelative": "Gravado há 55 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%200811%20-%20teu%20toque.opus",
       "defaultDurationSec": 319,
       "tracks": [
@@ -7394,7 +7502,7 @@
       "recordedDate": "28 de Outubro de 2026",
       "recordedIsoDate": "2026-10-28",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 61 dias",
+      "recordedRelative": "Gravado há 66 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%202810%20-%20sobre%20as%20aguas.opus",
       "defaultDurationSec": 573,
       "tracks": [
@@ -7588,7 +7696,7 @@
       "recordedDate": "11 de Outubro de 2026",
       "recordedIsoDate": "2026-10-11",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 78 dias",
+      "recordedRelative": "Gravado há 83 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20backup%20-%201110.m4a",
       "defaultDurationSec": 410,
       "tracks": [
@@ -7676,7 +7784,7 @@
       "recordedDate": "11 de Outubro de 2026",
       "recordedIsoDate": "2026-10-11",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 78 dias",
+      "recordedRelative": "Gravado há 83 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20backup%20-%201110-jesus-em-tua-presen%C3%A7a.m4a",
       "defaultDurationSec": 513,
       "tracks": [
@@ -7809,7 +7917,7 @@
       "recordedDate": "27 de Setembro de 2026",
       "recordedIsoDate": "2026-09-27",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 92 dias",
+      "recordedRelative": "Gravado há 97 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20backup%20-%202709-omega-ele-exaltado.m4a",
       "defaultDurationSec": 400,
       "tracks": [
@@ -7897,7 +8005,7 @@
       "recordedDate": "27 de Setembro de 2026",
       "recordedIsoDate": "2026-09-27",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 92 dias",
+      "recordedRelative": "Gravado há 97 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20backup%20-%202709-gratid%C3%A3o.m4a",
       "defaultDurationSec": 278,
       "tracks": [
@@ -7999,7 +8107,7 @@
       "recordedDate": "13 de Setembro de 2026",
       "recordedIsoDate": "2026-09-13",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 106 dias",
+      "recordedRelative": "Gravado há 111 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20backup%20-%201309%20Digno%20de%20Tudo.m4a",
       "defaultDurationSec": 443,
       "tracks": [
@@ -8270,7 +8378,7 @@
       "recordedDate": "13 de Setembro de 2026",
       "recordedIsoDate": "2026-09-13",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 106 dias",
+      "recordedRelative": "Gravado há 111 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20backup%20-%201309%20oh%20morte%20onde%20est%C3%A1s.m4a",
       "defaultDurationSec": 362,
       "tracks": [
@@ -8406,7 +8514,7 @@
       "recordedDate": "06 de Setembro de 2026",
       "recordedIsoDate": "2026-09-06",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 113 dias",
+      "recordedRelative": "Gravado há 118 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%200609%20em%20tua%20presen%C3%A7a.opus",
       "defaultDurationSec": 384,
       "tracks": [
@@ -8485,7 +8593,7 @@
       "recordedDate": "06 de Setembro de 2026",
       "recordedIsoDate": "2026-09-06",
       "relativeDateStyle": "gravado",
-      "recordedRelative": "Gravado há 113 dias",
+      "recordedRelative": "Gravado há 118 dias",
       "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%200609%20-%20Meu%20respirar.opus",
       "defaultDurationSec": 256,
       "tracks": [
