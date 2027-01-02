@@ -1,7 +1,96 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T01:04:18.262Z",
+  "updatedAt": "2027-01-02T01:13:09.045Z",
   "sessions": [
+    {
+      "id": "session-a-bencao",
+      "slug": "a-bencao",
+      "href": "/p/a-bencao",
+      "isExample": false,
+      "createdAt": "2027-01-02T01:13:06.194Z",
+      "defaultTheme": "light",
+      "headerKicker": "GRAVAÇÃO AO VIVO",
+      "headerBrand": "REC Music",
+      "badgeLabel": "Culto de Celebração",
+      "titleParts": [
+        "A BÊNÇÃO"
+      ],
+      "recordedDate": "31 de Dezembro de 2026",
+      "recordedIsoDate": "2026-12-31",
+      "relativeDateStyle": "gravado",
+      "recordedRelative": "Gravado há 2 dias",
+      "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/3112%20rafa%202.opus",
+      "defaultDurationSec": 313,
+      "tracks": [
+        {
+          "id": "nw-tr-1798852240710-1",
+          "number": "01",
+          "title": "A Bênção",
+          "artist": "Gabriel Guedes",
+          "startSec": 0,
+          "endSec": 313,
+          "timeRangeLabel": "00:00 - 05:13",
+          "lyrics": [
+            "Que o Senhor te abençoe",
+            "E faça brilhar Seu rosto em ti",
+            "Que conceda Sua graça",
+            "E te dê paz",
+            "-",
+            "Amém, amém, amém",
+            "Amém, amém, amém",
+            "-",
+            "Que a bênção se derrame",
+            "Até mil gerações",
+            "Tua família e teus filhos",
+            "E os filhos dos teus filhos",
+            "-",
+            "Sua presença te acompanhe",
+            "Por de trás, por diante",
+            "Do teu lado e em ti",
+            "É contigo, é por ti",
+            "-",
+            "E de dia, e de noite",
+            "Tua entrada e saída",
+            "Em teu riso, em teu choro",
+            "É contigo, é por ti",
+            "-",
+            "É contigo, é por ti",
+            "É contigo, é por ti",
+            "É contigo, é por ti",
+            "É contigo, é por ti"
+          ]
+        }
+      ],
+      "ministry": {
+        "kicker": "MINISTRAÇÃO",
+        "name": "Rafael Lima",
+        "role": "REC Music",
+        "imageUrl": "https://pub-4a05fb2a0a004e51b6dbbbe20dd688c4.r2.dev/3112%20Rafa%202.webp",
+        "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
+      },
+      "styleCategory": {
+        "kicker": "ESTILO & RAIZ",
+        "name": "Contemporâneo",
+        "subtitle": "Gabriel Guedes",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfUpi98rEtFUsli_nEMTEH53jNJVMZvj63bAr3Sp96MQ&s",
+        "description": "Medley contínuo com transições ao vivo e adoração congregacional."
+      },
+      "rhythm": {
+        "start": "medio",
+        "end": "agitado"
+      },
+      "videoBroadcast": {
+        "enabled": true,
+        "title": "Culto em Vídeo",
+        "subtitle": "Canal Oficial",
+        "badge": "TRANSMISSÃO AO VIVO",
+        "ctaText": "Ir direto para o momento do louvor",
+        "timestampLabel": "Início em 31:21",
+        "thumbnailUrl": "https://i.ytimg.com/vi/kG0IAJWSkys/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDMLVUTCjiRKeYyv6vrxC-l00o9bQ",
+        "videoUrl": "https://www.youtube.com/live/kG0IAJWSkys?t=1881",
+        "notes": "Registro integral do momento de adoração na transmissão ao vivo."
+      }
+    },
     {
       "id": "session-louve",
       "slug": "louve",
