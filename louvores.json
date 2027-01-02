@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T02:35:41.484Z",
+  "updatedAt": "2027-01-02T02:57:47.181Z",
   "sessions": [
     {
       "id": "session-a-bencao",
@@ -88,6 +88,134 @@
         "timestampLabel": "Início em 31:21",
         "thumbnailUrl": "https://i.ytimg.com/vi/kG0IAJWSkys/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDMLVUTCjiRKeYyv6vrxC-l00o9bQ",
         "videoUrl": "https://www.youtube.com/live/kG0IAJWSkys?t=1881",
+        "notes": "Registro integral do momento de adoração na transmissão ao vivo."
+      }
+    },
+    {
+      "id": "session-deus-outro-igual-nao-ha",
+      "slug": "deus-outro-igual-nao-ha",
+      "href": "/p/deus-outro-igual-nao-ha",
+      "isExample": false,
+      "createdAt": "2027-01-02T02:57:41.267Z",
+      "defaultTheme": "light",
+      "headerKicker": "GRAVAÇÃO AO VIVO",
+      "headerBrand": "REC Music",
+      "badgeLabel": "Culto de Celebração",
+      "titleParts": [
+        "DEUS",
+        "OUTRO IGUAL NÃO HÁ"
+      ],
+      "recordedDate": "31 de Dezembro de 2026",
+      "recordedIsoDate": "2026-12-31",
+      "relativeDateStyle": "gravado",
+      "recordedRelative": "Gravado há 2 dias",
+      "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/3112%20coral.opus",
+      "defaultDurationSec": 739,
+      "tracks": [
+        {
+          "id": "nw-tr-1798857541053-1",
+          "number": "01",
+          "title": "Deus",
+          "artist": "Eddie James",
+          "startSec": 0,
+          "endSec": 384,
+          "timeRangeLabel": "00:00 - 06:24",
+          "lyrics": [
+            "Deus: És o princípio",
+            "És o Verbo que estava com Deus.",
+            "Igual Tu és desde o início",
+            "Tudo Ele fez, por Ele fez",
+            "Pois em Ele coisa alguma se fez",
+            "Com Tua mão criaste",
+            "E não nós mesmos pois Tu És Deus",
+            "De todos é Pai,",
+            "Que está acima em todos, por todos vós",
+            "Deus, mui santo És",
+            "Verdade És, tem todo poder.",
+            "Deus, Jesus; e o Pai são um",
+            "Ontem, hoje, e para sempre És",
+            "-",
+            "Jeová! Yeshua! Eu Sou, Elohim!",
+            "Kadosh! És Santo! Quem se iguala a Ti?",
+            "Glorioso, Deus capaz e rei, vencedor!",
+            "Por Tua vontade tudo se fez!",
+            "-",
+            "Deus (Deus!), Tu És (Tu És!)",
+            "Bem antes da criação eras Deus (Deus!)",
+            "Antes de tudo (Tu És!), da terra, dos céus e dos anjos.",
+            "Deus, antes de tudo enfim, Agua vento e o ar em mim.",
+            "Nada e ninguém pode existir longe de ti Tu És Deus!",
+            "-",
+            "Quem tem armas, quem tem força para derrotar nosso Deus?",
+            "Que tudo vê, que tem revelação e o saber,",
+            "Quem pode esquadrinhar nosso Deus?"
+          ]
+        },
+        {
+          "id": "nw-tr-1798857585115-2",
+          "number": "02",
+          "title": "Outro Igual Não Há",
+          "artist": "Gabriel Guedes",
+          "startSec": 384,
+          "endSec": 739,
+          "timeRangeLabel": "06:24 - 12:19",
+          "lyrics": [
+            "Sobre o trono está",
+            "Jesus, Santo",
+            "Digno de adoração",
+            "Honra e glória",
+            "-",
+            "Digno é o Senhor",
+            "O Cordeiro que no trono está",
+            "Outro igual não há",
+            "-",
+            "Toda a criação",
+            "Só a Ele rende adoração",
+            "Outro igual não há",
+            "-",
+            "Ao Rei nós coroamos",
+            "Ao Rei nós coroamos",
+            "Ao Rei nós coroamos",
+            "De tudo Ele é Senhor",
+            "-",
+            "Somente o Rei é Digno",
+            "Somente o Rei é Digno",
+            "Somente o Rei é Digno",
+            "De tudo ele é Senhor",
+            "-",
+            "Outro igual não há",
+            "Outro igual não há",
+            "Outro igual não há"
+          ]
+        }
+      ],
+      "ministry": {
+        "kicker": "MINISTRAÇÃO",
+        "name": "REC Coral",
+        "role": "REC Music",
+        "imageUrl": "https://pub-4a05fb2a0a004e51b6dbbbe20dd688c4.r2.dev/3112%20Coral.webp",
+        "bio": "Condução de louvor gravada ao vivo com ministração congregacional."
+      },
+      "styleCategory": {
+        "kicker": "ESTILO & RAIZ",
+        "name": "Clássico",
+        "subtitle": "Eddie James",
+        "imageUrl": "https://multitracks.blob.core.windows.net/public/images/albums/568/4481.jpg",
+        "description": "Medley contínuo com transições ao vivo e adoração congregacional."
+      },
+      "rhythm": {
+        "start": "medio",
+        "end": "medio"
+      },
+      "videoBroadcast": {
+        "enabled": true,
+        "title": "Culto em Vídeo",
+        "subtitle": "Canal Oficial",
+        "badge": "TRANSMISSÃO AO VIVO",
+        "ctaText": "Ir direto para o momento do louvor",
+        "timestampLabel": "Início em 1:46:45",
+        "thumbnailUrl": "https://i.ytimg.com/vi/kG0IAJWSkys/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDMLVUTCjiRKeYyv6vrxC-l00o9bQ",
+        "videoUrl": "https://www.youtube.com/live/kG0IAJWSkys?t=6405",
         "notes": "Registro integral do momento de adoração na transmissão ao vivo."
       }
     },
