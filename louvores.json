@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T01:13:09.045Z",
+  "updatedAt": "2027-01-02T02:03:25.837Z",
   "sessions": [
     {
       "id": "session-a-bencao",
@@ -88,6 +88,116 @@
         "timestampLabel": "Início em 31:21",
         "thumbnailUrl": "https://i.ytimg.com/vi/kG0IAJWSkys/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDMLVUTCjiRKeYyv6vrxC-l00o9bQ",
         "videoUrl": "https://www.youtube.com/live/kG0IAJWSkys?t=1881",
+        "notes": "Registro integral do momento de adoração na transmissão ao vivo."
+      }
+    },
+    {
+      "id": "session-estamos-de-pe-ele-e-deus",
+      "slug": "estamos-de-pe-ele-e-deus",
+      "href": "/p/estamos-de-pe-ele-e-deus",
+      "isExample": false,
+      "createdAt": "2027-01-02T02:03:04.458Z",
+      "defaultTheme": "light",
+      "headerKicker": "GRAVAÇÃO AO VIVO",
+      "headerBrand": "REC Music",
+      "badgeLabel": "Culto de Celebração",
+      "titleParts": [
+        "ESTAMOS DE PÉ",
+        "ELE É DEUS"
+      ],
+      "recordedDate": "31 de Dezembro de 2026",
+      "recordedIsoDate": "2026-12-31",
+      "relativeDateStyle": "gravado",
+      "recordedRelative": "Gravado há 2 dias",
+      "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20rec%20-%203112%20rafa%203.opus",
+      "defaultDurationSec": 680,
+      "tracks": [
+        {
+          "id": "nw-tr-1798854831242-1",
+          "number": "01",
+          "title": "Estamos de Pé",
+          "artist": "Marcus Salles",
+          "startSec": 0,
+          "endSec": 373,
+          "timeRangeLabel": "00:00 - 06:13",
+          "lyrics": [
+            "Pressionados, mas não desanimados",
+            "Perplexos, mas não desesperados",
+            "Estamos de pé",
+            "Perseguidos, mas não abandonados",
+            "Abatidos, mas não destruídos",
+            "Estamos de pé",
+            "-",
+            "A perseguição não parou a igreja",
+            "O coliseu não parou a igreja",
+            "Os leões não pararam a igreja do Senhor",
+            "O inferno não pode prevalecer",
+            "Vamos avançar, não vamos parar de crescer",
+            "Ninguém pode parar a igreja do Senhor",
+            "-",
+            "Não caminhamos pelo que vemos",
+            "O que nos move é o que nós cremos",
+            "Nação santa, somos a igreja",
+            "Vivemos por fé",
+            "Estamos de pé"
+          ]
+        },
+        {
+          "id": "nw-tr-1798854856290-2",
+          "number": "02",
+          "title": "Ele É Deus",
+          "artist": "Get Worship",
+          "startSec": 373,
+          "endSec": 680,
+          "timeRangeLabel": "06:13 - 11:20",
+          "lyrics": [
+            "Mesmo perdido, Ele me encontrou",
+            "Me viu em meio à multidão",
+            "Meus erros Ele pode transformar",
+            "Ele é bem melhor do que posso imaginar",
+            "-",
+            "Ele é Deus, Ele é Deus",
+            "Ele é Deus, Ele é Deus",
+            "Ele é Deus, Ele é Deus",
+            "Ele é Deus, Ele é Deus",
+            "-",
+            "Se o mais alto que eu chegar for aos Teus pés",
+            "Eu me alegrarei",
+            "Se da Tua glória eu puder provar",
+            "Grato eu serei",
+            "Teu amor me alcançou",
+            "Minha vida transformou",
+            "Deus, Tu és tudo para mim"
+          ]
+        }
+      ],
+      "ministry": {
+        "kicker": "MINISTRAÇÃO",
+        "name": "Rafael Lima",
+        "role": "REC Music",
+        "imageUrl": "https://pub-4a05fb2a0a004e51b6dbbbe20dd688c4.r2.dev/3112%20rafa%203.webp",
+        "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
+      },
+      "styleCategory": {
+        "kicker": "ESTILO & RAIZ",
+        "name": "Contemporâneo",
+        "subtitle": "Marcus Salles",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNW2E3iwZjdy0C7pP8oX1bWMnU9fPqRPkJVqilbmPDq6bemeYlD5OKCiPh&s=10",
+        "description": "Medley contínuo com transições ao vivo e adoração congregacional."
+      },
+      "rhythm": {
+        "start": "agitado",
+        "end": "agitado"
+      },
+      "videoBroadcast": {
+        "enabled": true,
+        "title": "Culto em Vídeo",
+        "subtitle": "Canal Oficial",
+        "badge": "TRANSMISSÃO AO VIVO",
+        "ctaText": "Ir direto para o momento do louvor",
+        "timestampLabel": "Início em 55:26",
+        "thumbnailUrl": "https://i.ytimg.com/vi/kG0IAJWSkys/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDMLVUTCjiRKeYyv6vrxC-l00o9bQ",
+        "videoUrl": "https://www.youtube.com/live/kG0IAJWSkys?t=3326",
         "notes": "Registro integral do momento de adoração na transmissão ao vivo."
       }
     },
