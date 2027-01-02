@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T02:13:55.288Z",
+  "updatedAt": "2027-01-02T02:23:19.356Z",
   "sessions": [
     {
       "id": "session-a-bencao",
@@ -198,6 +198,101 @@
         "timestampLabel": "Início em 55:26",
         "thumbnailUrl": "https://i.ytimg.com/vi/kG0IAJWSkys/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDMLVUTCjiRKeYyv6vrxC-l00o9bQ",
         "videoUrl": "https://www.youtube.com/live/kG0IAJWSkys?t=3326",
+        "notes": "Registro integral do momento de adoração na transmissão ao vivo."
+      }
+    },
+    {
+      "id": "session-estou-contigo-bondade-de-deus",
+      "slug": "estou-contigo-bondade-de-deus",
+      "href": "/p/estou-contigo-bondade-de-deus",
+      "isExample": false,
+      "createdAt": "2027-01-02T02:23:08.922Z",
+      "defaultTheme": "light",
+      "headerKicker": "GRAVAÇÃO AO VIVO",
+      "headerBrand": "REC Music",
+      "badgeLabel": "Culto de Celebração",
+      "titleParts": [
+        "ESTOU CONTIGO",
+        "BONDADE DE DEUS"
+      ],
+      "recordedDate": "31 de Dezembro de 2026",
+      "recordedIsoDate": "2026-12-31",
+      "relativeDateStyle": "gravado",
+      "recordedRelative": "Gravado há 2 dias",
+      "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20rec%20-%203112%20vinicius.opus",
+      "defaultDurationSec": 199,
+      "tracks": [
+        {
+          "id": "nw-tr-1798856090635-1",
+          "number": "01",
+          "title": "Estou Contigo",
+          "artist": "Shirley Carvalhaes",
+          "startSec": 0,
+          "endSec": 88,
+          "timeRangeLabel": "00:00 - 01:28",
+          "lyrics": [
+            "Se entrares na batalha",
+            "Eu contigo lutarei",
+            "Se pisares nos espinhos",
+            "Eu contigo pisarei",
+            "-",
+            "Não te deixo, ó meu filho",
+            "Seja onde quer que andar",
+            "E ao teu lado para te guiar"
+          ]
+        },
+        {
+          "id": "nw-tr-1798856150418-2",
+          "number": "02",
+          "title": "Bondade de Deus",
+          "artist": "Isaias Saad",
+          "startSec": 88,
+          "endSec": 199,
+          "timeRangeLabel": "01:28 - 03:19",
+          "lyrics": [
+            "És fiel em todo tempo",
+            "Em todo tempo Tu és tão, tão bom",
+            "Com todo fôlego que tenho",
+            "Eu cantarei da bondade de Deus",
+            "Eu cantarei da Tua bondade, Jesus",
+            "-",
+            "Tua bondade me seguirá",
+            "Me seguirá, Senhor",
+            "-",
+            "Eu me rendo a Ti, te dou meu ser",
+            "Entrego tudo a Ti",
+            "Tua bondade me seguirá",
+            "Me seguirá, Senhor"
+          ]
+        }
+      ],
+      "ministry": {
+        "kicker": "MINISTRAÇÃO",
+        "name": "Pr. Vinícius Diniz",
+        "role": "REC Music",
+        "imageUrl": "https://pub-4a05fb2a0a004e51b6dbbbe20dd688c4.r2.dev/Image%2020%5B.webp",
+        "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
+      },
+      "styleCategory": {
+        "kicker": "ESTILO & RAIZ",
+        "name": "Clássico",
+        "subtitle": "Shirley Carvalhaes",
+        "imageUrl": "https://i.scdn.co/image/ab67616d0000b2732e09f978bce5305cc408f800",
+        "description": "Medley contínuo com transições ao vivo e adoração congregacional."
+      },
+      "rhythm": {
+        "start": "medio",
+        "end": "medio"
+      },
+      "videoBroadcast": {
+        "enabled": true,
+        "title": "Culto em Vídeo",
+        "subtitle": "Canal Oficial",
+        "badge": "TRANSMISSÃO AO VIVO",
+        "ctaText": "Ir direto para o momento do louvor",
+        "timestampLabel": "Início em 2:06:25",
+        "thumbnailUrl": "https://i.ytimg.com/vi/kG0IAJWSkys/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDMLVUTCjiRKeYyv6vrxC-l00o9bQ",
+        "videoUrl": "https://www.youtube.com/live/kG0IAJWSkys?t=7585",
         "notes": "Registro integral do momento de adoração na transmissão ao vivo."
       }
     },
