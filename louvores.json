@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T02:03:25.837Z",
+  "updatedAt": "2027-01-02T02:13:55.288Z",
   "sessions": [
     {
       "id": "session-a-bencao",
@@ -202,6 +202,92 @@
       }
     },
     {
+      "id": "session-gratidao-2",
+      "slug": "gratidao-2",
+      "href": "/p/gratidao-2",
+      "isExample": false,
+      "createdAt": "2027-01-02T02:10:39.266Z",
+      "defaultTheme": "light",
+      "headerKicker": "GRAVAÇÃO AO VIVO",
+      "headerBrand": "REC Music",
+      "badgeLabel": "Culto de Celebração",
+      "titleParts": [
+        "GRATIDÃO"
+      ],
+      "recordedDate": "31 de Dezembro de 2026",
+      "recordedIsoDate": "2026-12-31",
+      "relativeDateStyle": "gravado",
+      "recordedRelative": "Gravado há 2 dias",
+      "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20rec%20-%203112%20virgilio.opus",
+      "defaultDurationSec": 289,
+      "tracks": [
+        {
+          "id": "nw-tr-1798855444483-1",
+          "number": "01",
+          "title": "Gratidão",
+          "artist": "Fhop music",
+          "startSec": 0,
+          "endSec": 289,
+          "timeRangeLabel": "00:00 - 04:49",
+          "lyrics": [
+            "Nada novo achei",
+            "Pra dizer então",
+            "Como expressar",
+            "Minha gratidão",
+            "-",
+            "Posso até cantar",
+            "Alguma canção",
+            "Que vai acabar",
+            "Mas a Tua, não",
+            "-",
+            "Então vou levantar",
+            "As minhas mãos e louvar",
+            "Pois tudo o que tenho é um",
+            "Aleluia, aleluia",
+            "-",
+            "Sei que é simples pra um Rei",
+            "Mas não tenho nada além",
+            "De um coração cantando",
+            "Aleluia, aleluia",
+            "-",
+            "Ei, meu coração, não se envergonhe",
+            "Cante essa canção",
+            "Pois sei que há fôlego nesses pulmões",
+            "Vamos, louve ao Senhor"
+          ]
+        }
+      ],
+      "ministry": {
+        "kicker": "MINISTRAÇÃO",
+        "name": "Virgílio Rocha",
+        "role": "REC Music",
+        "imageUrl": "https://pub-4a05fb2a0a004e51b6dbbbe20dd688c4.r2.dev/3112%20virgilio.webp",
+        "bio": "Condução de louvor gravada ao vivo com ministração espontânea."
+      },
+      "styleCategory": {
+        "kicker": "ESTILO & RAIZ",
+        "name": "Contemporâneo",
+        "subtitle": "Fhop music",
+        "imageUrl": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxASEhISEhAREBUVEBAYFhIYGREVFRYYFRIWFxcZFhUZHiggGBooGxUVITEhJzUrLi4uFx8zODMtNygtLisBCgoKDg0OGg8QGi0lIB0rLS0rLS0uLS0vNzUtLSsrLS03Ky0rMS0rLSsrKzQuKy0tKy0uLS0tNystLS01NS0tK//AABEIAOEA4QMBIgACEQEDEQH/xAAcAAEAAQUBAQAAAAAAAAAAAAAABAIDBQYHAQj/xABFEAACAgECAwYCBgUJBwUAAAABAgADEQQSBSExBhMiQVFhB3EUIzKBkaFCUmKC0SQzcrGys8Hh8AgVJXWStMIXNVNjc//EABkBAQEBAQEBAAAAAAAAAAAAAAAEAwEFAv/EAB4RAQACAgMBAQEAAAAAAAAAAAABAgMRBBIhIkEx/9oADAMBAAIRAxEAPwDhsREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQET0LGIHkREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBL1FBbn5S5o9IX59FHn6/KZFq8cgIGPauWisnOktugXr19IEIpKZdslswKYiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAk3hugNp9FHU/4COGcPa5sdFHVv8B7zc9FoQAqqOXkJ9Ur2nT5tbrG2Pr0eAABgCeNoSegm7LUmnK1AM17Ak7NgZQM5PeOCtSjBy+CTtP2VwzXdZxF61GNQddp2IWytyLWqYgkAM42k4DEEeE7SCOU9GvDjXqK3JnbmmqITkvM+v8ACYtzN47RcCXDWVADaFLoM7Sj42W1557TuXKnJUkczk7dPtrAkebDNJU48nZEKZ6ykrLtjiWGeYNlDTyemeQEREBERAREQEREBERAREQEREBERASuqsscD+AA9SfIS/p+H3WLuSp2XOMgHGfnJFGndcBkZfEScgjOMY69YEG6krjOCD0I5gyTwvhz3NtHQdW9P85Pp0DXtsXzPM+mPP8Aw++bnw7hS0oEUfM+ZM7pzaFpNEtahVGAP9c5sPBNPghs7W31onqHtcIrfNcs4/oTF6hwnTmfyH8Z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",
+        "description": "Medley contínuo com transições ao vivo e adoração congregacional."
+      },
+      "rhythm": {
+        "start": "medio",
+        "end": "medio"
+      },
+      "videoBroadcast": {
+        "enabled": true,
+        "title": "Culto em Vídeo",
+        "subtitle": "Canal Oficial",
+        "badge": "TRANSMISSÃO AO VIVO",
+        "ctaText": "Ir direto para o momento do louvor",
+        "timestampLabel": "Início em 36:33",
+        "thumbnailUrl": "https://i.ytimg.com/vi/kG0IAJWSkys/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDMLVUTCjiRKeYyv6vrxC-l00o9bQ",
+        "videoUrl": "https://www.youtube.com/live/kG0IAJWSkys?t=2193",
+        "notes": "Registro integral do momento de adoração na transmissão ao vivo."
+      }
+    },
+    {
       "id": "session-louve",
       "slug": "louve",
       "href": "/p/louve",
@@ -306,6 +392,109 @@
         "timestampLabel": "Início em 31:20",
         "thumbnailUrl": "https://i.ytimg.com/vi/kG0IAJWSkys/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDMLVUTCjiRKeYyv6vrxC-l00o9bQ",
         "videoUrl": "https://www.youtube.com/live/kG0IAJWSkys?t=1880",
+        "notes": "Registro integral do momento de adoração na transmissão ao vivo."
+      }
+    },
+    {
+      "id": "session-vida-aos-sepulcros",
+      "slug": "vida-aos-sepulcros",
+      "href": "/p/vida-aos-sepulcros",
+      "isExample": false,
+      "createdAt": "2027-01-02T02:13:51.170Z",
+      "defaultTheme": "light",
+      "headerKicker": "GRAVAÇÃO AO VIVO",
+      "headerBrand": "REC Music",
+      "badgeLabel": "Culto de Celebração",
+      "titleParts": [
+        "VIDA AOS SEPULCROS"
+      ],
+      "recordedDate": "31 de Dezembro de 2026",
+      "recordedIsoDate": "2026-12-31",
+      "relativeDateStyle": "gravado",
+      "recordedRelative": "Gravado há 2 dias",
+      "audioSrc": "https://pub-ccd089c74f1e4135a7f0d98c9cc3da47.r2.dev/00%20-%20rec%20-%203112%20yasmin.opus",
+      "defaultDurationSec": 267,
+      "tracks": [
+        {
+          "id": "nw-tr-1798855864573-1",
+          "number": "01",
+          "title": "Vida Aos Sepulcros",
+          "artist": "Gabriela Rocha",
+          "startSec": 0,
+          "endSec": 267,
+          "timeRangeLabel": "00:00 - 04:27",
+          "lyrics": [
+            "No mundo busquei",
+            "Mas não preencheu-me",
+            "Canções tão vazias",
+            "Tesouros que um dia",
+            "Se consumarão",
+            "-",
+            "Então Você veio",
+            "E me trouxe pra perto",
+            "E todo desejo",
+            "É satisfeito em Seu amor",
+            "-",
+            "Não há nada, nada melhor",
+            "Não há nada, nada melhor",
+            "Não há nada, nada melhor que meu Deus",
+            "-",
+            "Não tenho medo",
+            "De expor minhas fraquezas",
+            "Defeitos e falhas",
+            "Não vou esconder",
+            "Um amigo encontrei",
+            "-",
+            "O Deus das montanhas",
+            "É o Deus dos vales",
+            "E não há lugar",
+            "Que a Sua graça",
+            "Não possa me achar",
+            "-",
+            "Não há nada, nada melhor",
+            "Não há nada, nada melhor",
+            "Não há nada, nada melhor que meu Deus",
+            "-",
+            "Torna o luto em festa",
+            "A vergonha em glória",
+            "Traz beleza às cinzas",
+            "O Senhor pode fazer",
+            "-",
+            "Traz a vida aos sepulcros",
+            "Faz de ossos, soldados",
+            "Faz no mar um caminho",
+            "O Senhor pode fazer",
+            "Só o Senhor pode fazer"
+          ]
+        }
+      ],
+      "ministry": {
+        "kicker": "MINISTRAÇÃO",
+        "name": "Yasmin Almeida",
+        "role": "REC Music",
+        "imageUrl": "https://pub-4a05fb2a0a004e51b6dbbbe20dd688c4.r2.dev/3112%20yasmin.webp",
+        "bio": "Condução de louvor gravada ao vivo com ministração congregacional."
+      },
+      "styleCategory": {
+        "kicker": "ESTILO & RAIZ",
+        "name": "Contemporâneo",
+        "subtitle": "Gabriela Rocha",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8xgye0jScj05YdPM72sM7d2B2dir0gXDizqI0MVfp_rQCqYPf9RDX-O_A&s=10",
+        "description": "Medley contínuo com transições ao vivo e adoração congregacional."
+      },
+      "rhythm": {
+        "start": "medio",
+        "end": "agitado"
+      },
+      "videoBroadcast": {
+        "enabled": true,
+        "title": "Culto em Vídeo",
+        "subtitle": "Canal Oficial",
+        "badge": "TRANSMISSÃO AO VIVO",
+        "ctaText": "Ir direto para o momento do louvor",
+        "timestampLabel": "Início em 41:52",
+        "thumbnailUrl": "https://i.ytimg.com/vi/kG0IAJWSkys/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDMLVUTCjiRKeYyv6vrxC-l00o9bQ",
+        "videoUrl": "https://www.youtube.com/live/kG0IAJWSkys?t=2512",
         "notes": "Registro integral do momento de adoração na transmissão ao vivo."
       }
     },
