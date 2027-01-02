@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T02:57:47.181Z",
+  "updatedAt": "2027-01-02T05:16:23.664Z",
   "sessions": [
     {
       "id": "session-a-bencao",
@@ -745,7 +745,7 @@
       ],
       "ministry": {
         "kicker": "MINISTRAÇÃO",
-        "name": "Jackson",
+        "name": "Jadson Nascimento",
         "role": "REC Music",
         "imageUrl": "https://pub-4a05fb2a0a004e51b6dbbbe20dd688c4.r2.dev/3112%20Jackson.webp",
         "bio": "Condução de louvor gravada ao vivo com ministração congregacional."
